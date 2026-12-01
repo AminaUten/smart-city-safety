@@ -203,10 +203,19 @@ export function RegisterPage() {
 
 /* ── Email code (shared by verification and password reset) ───────────── */
 
+/** Public demo build: accounts run in the browser, no email is sent (see browserBackend.js). */
+const isBrowserDemo = () => getConfig().backend === 'browser';
+
 function DevCodeNotice({ pending }) {
   const t = useT();
   if (!pending?.devCode) return null;
-  return <Notice tone="demo" icon="info" title={t('auth.devTitle')}>{t('auth.devText', { code: pending.devCode })}</Notice>;
+  // Public demo (no server): the code is shown here by design. Dev server without email: the developer note.
+  const demo = isBrowserDemo();
+  return (
+    <Notice tone="demo" icon="info" title={t(demo ? 'auth.demoCodeTitle' : 'auth.devTitle')}>
+      {t(demo ? 'auth.demoCodeText' : 'auth.devText', { code: pending.devCode })}
+    </Notice>
+  );
 }
 
 function ResendRow({ pending, onChangeEmail }) {
@@ -271,10 +280,10 @@ export function VerifyPage() {
 
   return (
     <form className="form" onSubmit={(e) => { e.preventDefault(); submit(); }} noValidate>
-      <AuthTitle title={t('auth.verifyTitle')} sub={t('auth.sentTo', { email: pending.email })} />
+      <AuthTitle title={t('auth.verifyTitle')} sub={t(isBrowserDemo() ? 'auth.demoSentTo' : 'auth.sentTo', { email: pending.email })} />
       <DevCodeNotice pending={pending} />
       <CodeInput ref={inputRef} value={code} onChange={(v) => { setCode(v); setError(null); }} onComplete={submit} label={t('auth.codeLabel')} disabled={loading} />
-      <p className="fine-print">{t('auth.codeExpires')}</p>
+      <p className="fine-print">{t(isBrowserDemo() ? 'auth.demoCodeHint' : 'auth.codeExpires')}</p>
       {error && <Notice tone="danger">{error}</Notice>}
       <Button type="submit" variant="primary" size="lg" block loading={loading} disabled={code.length !== 6}>{t('auth.verify')}</Button>
       <ResendRow pending={pending} onChangeEmail={async () => { await cancelVerification(); navigate('/register', { replace: true }); }} />
@@ -349,7 +358,7 @@ export function ResetPasswordPage() {
 
   return (
     <form className="form" onSubmit={submit} noValidate>
-      <AuthTitle title={t('auth.resetTitle')} sub={t('auth.resetSub', { email: pending.email })} />
+      <AuthTitle title={t('auth.resetTitle')} sub={t(isBrowserDemo() ? 'auth.demoResetSub' : 'auth.resetSub', { email: pending.email })} />
       <DevCodeNotice pending={pending} />
       <CodeInput value={code} onChange={(v) => { setCode(v); errors.clear('code'); }} label={t('auth.codeLabel')} />
       {errors.fieldText('code') && <span className="field__error" role="alert">{errors.fieldText('code')}</span>}

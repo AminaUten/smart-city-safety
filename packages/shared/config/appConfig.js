@@ -30,6 +30,13 @@ export const defaultConfig = {
   /** "demo" = everything runs locally. "production" = providers default to "backend". */
   mode: 'demo',
   apiBaseUrl: '',
+  /**
+   * Where accounts, trusted contacts and SOS are handled:
+   *   "server"  → the Lumière API (apps/api) at apiBaseUrl — real email codes and SMS when configured;
+   *   "browser" → the built-in demo backend for a public link with no server: data stays in the visitor's
+   *               browser, codes are shown on screen, no SMS is sent (the app says so).
+   */
+  backend: 'server',
 
   map: {
     provider: 'osm', // osm | maptiler | carto-voyager | carto-light (see constants/mapProviders.js)
@@ -116,6 +123,7 @@ export const defaultConfig = {
 const ENV_KEYS = {
   APP_MODE: ['mode'],
   API_BASE_URL: ['apiBaseUrl'],
+  BACKEND: ['backend'],
   APP_NAME: ['branding', 'name'],
   MAP_PROVIDER: ['map', 'provider'],
   MAPTILER_KEY: ['map', 'maptilerKey'],

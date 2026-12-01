@@ -12,6 +12,7 @@
     "dev:web": "npm run dev --workspace @jaryq/web",
     "dev:api": "npm run dev --workspace @jaryq/api",
     "build": "npm run build --workspace @jaryq/web",
+    "build:demo": "npm run build:demo --workspace @jaryq/web",
     "build:web": "npm run build --workspace @jaryq/web",
     "preview:web": "npm run preview --workspace @jaryq/web",
     "start": "NODE_ENV=production npm start --workspace @jaryq/api",

@@ -1,6 +1,8 @@
-# Netlify: deploy the web app from the monorepo root.
+# Netlify: the public demo (no server). Accounts, trusted contacts and SOS run on the built-in
+# browser backend — data stays in each visitor's browser and no SMS is sent (the app says so).
+# For the full version with the Lumière API, host apps/api instead (see docs/DEPLOYMENT.md).
 [build]
-  command = "npm run build:web"
+  command = "npm run build:demo"
   publish = "apps/web/dist"
 
 [build.environment]

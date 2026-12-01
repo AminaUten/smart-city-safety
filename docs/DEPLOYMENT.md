@@ -1,52 +1,67 @@
 # Deployment
 
-## Web: public URL
+There are two ways to put Lumière online:
 
-The web app is a static single-page app (`apps/web/dist`). SPA rewrites are already configured, so deep links
-such as `/place/landmark-baiterek` work after a reload.
+| | Public demo | Full version |
+| --- | --- | --- |
+| What runs | Static web app only | Web app + Lumière API (`apps/api`) |
+| Accounts, contacts, SOS | Built-in browser backend: same rules, data stays in each visitor's browser | Server database, shared across devices |
+| Email code | Shown on screen (labelled "Demo version") | Emailed with Resend |
+| SOS SMS | **Not sent** — the app says so and offers "send from my own phone" | Sent with Twilio, with delivery receipts |
+| Cost / setup | Free, no keys | Hosting with a persistent disk + Resend + Twilio |
+| Build | `npm run build:demo` | `npm run build:web` + `npm start` |
 
-Push the `smart-city-safety` folder to a GitHub repository first (it can be the repo root).
+Push the `smart-city-safety` folder to a GitHub repository first (it is the repo root).
 
-### Vercel
-1. On vercel.com, choose **Add New → Project** and import the repository.
-2. Set **Root Directory** to `apps/web`. Vercel detects the npm workspace and installs from the monorepo root.
-3. Framework preset: **Vite**. Build command `npm run build`, output directory `dist` (the defaults).
-4. Optional: add environment variables (`VITE_…`) from `.env.example`.
-5. Click **Deploy**. You get a public URL such as `https://lumiere.vercel.app`.
+---
 
-`apps/web/vercel.json` holds the SPA rewrite.
+## Public demo
 
-CLI alternative:
-```bash
-npm i -g vercel
-cd apps/web && vercel          # preview
-vercel --prod                  # production
-```
+### GitHub Pages (automatic)
+`.github/workflows/demo-pages.yml` runs the tests, builds the demo and publishes it on every push to `main`.
 
-### Netlify
-1. On app.netlify.com, choose **Add new site → Import an existing project** and pick the repository.
-2. Leave **Base directory** empty (the repo root). `netlify.toml` already sets:
-   - build command `npm run build:web`
-   - publish directory `apps/web/dist`
-   - Node 22 and the SPA redirect
-3. Optional: add `VITE_…` environment variables under **Site configuration → Environment variables**.
-4. Click **Deploy**.
+1. Push the repository to GitHub.
+2. Repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. Open the **Actions** tab and wait for "Demo on GitHub Pages" to finish (about 2 minutes).
+4. The link is `https://<your-github-name>.github.io/<repository-name>/`.
 
-CLI alternative:
-```bash
-npm i -g netlify-cli
-npm run build:web
-netlify deploy --dir=apps/web/dist          # preview
-netlify deploy --dir=apps/web/dist --prod   # production
-```
+GitHub Pages is free for **public** repositories. For a private repository use Netlify or Vercel below.
+
+### Netlify (works with private repositories)
+1. On app.netlify.com: **Add new site → Import an existing project → GitHub**, pick the repository.
+2. Leave every field as it is: `netlify.toml` sets the demo build (`npm run build:demo`), `apps/web/dist`, Node 22 and the SPA redirect.
+3. **Deploy**. You get `https://<name>.netlify.app`, redeployed on every push.
+
+### Vercel (works with private repositories)
+1. On vercel.com: **Add New → Project**, import the repository.
+2. **Root Directory: `apps/web`**. `apps/web/vercel.json` sets the demo build and the SPA rewrite.
+3. **Deploy**.
+
+---
+
+## Full version (real email and SMS)
+
+The API serves the web app too (`SERVE_WEB`), so one Node service is enough. Any host with Node 22.13+
+and a persistent disk works (Render, Railway, Fly.io, a VPS).
+
+1. Copy `apps/api/.env.example` to the host's environment variables. Required in production:
+   `NODE_ENV=production`, `RESEND_API_KEY`, `EMAIL_FROM` (an address on a domain verified in Resend),
+   `DATABASE_FILE` on the persistent disk, `TRUST_PROXY=true` behind the host's proxy.
+   For SOS SMS: `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM_NUMBER` or `TWILIO_MESSAGING_SERVICE_SID`,
+   and `PUBLIC_API_URL` for delivery receipts.
+2. Build command: `npm ci && npm run build:web`. Start command: `npm start`.
+3. Health check: `GET /api/health` shows which email and SMS providers are active.
+
+The server refuses to start in production without an email provider, so it can never show codes on screen there.
 
 ### Checklist after deploying
-- Open the URL on desktop and phone. The layout switches to a bottom sheet + bottom nav below 760 px.
-- Search "EXPO" and "Kabanbay": results show **Demo** and **Live** tags.
-- Switch the language in Profile → Settings (Қазақша / Русский / English).
-- Open a place, then tap **Route here**: real walking routes with safe-spot counts.
-- Tap the flame, then **Nearest police**.
-- Geolocation needs HTTPS. Vercel and Netlify provide it. Outside Astana, the labelled demo location is used.
+- Open the URL on a laptop and a phone. Below 760 px the layout switches to a bottom sheet + bottom navigation.
+- Create an account, enter the code, add a trusted contact in the setup window.
+- Press **SOS**: a 5-second countdown with **CANCEL**; cancel once, then let it finish.
+- Settings: switch theme (Auto / Day / Night) and language (Қазақша / Русский / English).
+- Reload the page: you stay signed in. Sign out and sign in again.
+- Open a place, then **Route here**: real walking routes with safe-spot counts.
+- Geolocation needs HTTPS (all hosts above provide it). Outside Astana, a labelled demo location is used.
 
 ---
 

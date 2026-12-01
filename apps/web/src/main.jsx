@@ -8,6 +8,7 @@ import './styles/components.css';
 import './styles/layout.css';
 import './styles/map.css';
 import './styles/features.css';
+import './styles/account.css';
 
 // Start shared services with web storage + Vite env vars (VITE_*), then render.
 // Accounts and SOS use the Lumière API: same origin (/api) unless VITE_API_BASE_URL points elsewhere.

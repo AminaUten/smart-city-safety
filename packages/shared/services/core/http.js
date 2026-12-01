@@ -3,6 +3,7 @@
  * and error shapes are consistent. UI components never call fetch directly.
  */
 import { getConfig, getAuthToken, notifyUnauthorized } from './registry.js';
+import { browserApiRequest } from './browserBackend.js';
 
 export class ServiceError extends Error {
   constructor(message, { status, code, cause, field, retryAfter, data } = {}) {
@@ -68,11 +69,20 @@ function safeParse(text) {
  * A 401 on an authenticated request means the session ended — the auth store signs the user out.
  */
 export async function apiRequest(path, opts = {}) {
-  const { apiBaseUrl } = getConfig();
+  const { apiBaseUrl, backend } = getConfig();
+  const token = opts.auth === false ? null : getAuthToken();
+  if (backend === 'browser') {
+    // Public demo without a server: same endpoints and rules, stored in this browser (see browserBackend.js).
+    try {
+      return await browserApiRequest(path, { method: opts.method, body: opts.body, token });
+    } catch (e) {
+      if (token && e instanceof ServiceError && e.status === 401) notifyUnauthorized();
+      throw e;
+    }
+  }
   if (!apiBaseUrl) {
     throw new ServiceError('No backend configured. Set VITE_API_BASE_URL / EXPO_PUBLIC_API_BASE_URL.', { code: 'no-backend' });
   }
-  const token = opts.auth === false ? null : getAuthToken();
   try {
     return await fetchJson(`${apiBaseUrl.replace(/\/$/, '')}${path}`, {
       ...opts,

@@ -23,7 +23,9 @@ const PENDING = 'pendingVerification';
 let serverInfo = null;
 
 export function describeAuth() {
-  return { provider: 'backend', isDemo: false, configured: Boolean(getConfig().apiBaseUrl) };
+  const { backend, apiBaseUrl } = getConfig();
+  if (backend === 'browser') return { provider: 'browser', isDemo: true, configured: true };
+  return { provider: 'backend', isDemo: false, configured: Boolean(apiBaseUrl) };
 }
 
 /** Which providers the server has configured (email: resend|console, sms: twilio|none). Cached. */

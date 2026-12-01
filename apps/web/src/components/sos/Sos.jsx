@@ -206,11 +206,14 @@ function SosOverlay({ sos }) {
     );
   } else if (phase === 'failed') {
     const notConfigured = sos.event?.notificationStatus === 'not_configured';
+    const browserDemo = notConfigured && getConfig().backend === 'browser';
+    const title = browserDemo ? t('sos.demoTitle') : notConfigured ? t('sos.notConfiguredTitle') : t('sos.failedTitle');
+    const text = browserDemo ? t('sos.demoText') : notConfigured ? t('sos.notConfiguredText') : t('sos.failedText');
     body = (
       <>
-        <StatusIcon tone="bad" icon="alert" />
-        <h2 id="sos-title" className="sos-title">{notConfigured ? t('sos.notConfiguredTitle') : t('sos.failedTitle')}</h2>
-        <p className="sos-text">{notConfigured ? t('sos.notConfiguredText') : t('sos.failedText')}</p>
+        <StatusIcon tone={browserDemo ? 'warn' : 'bad'} icon="alert" />
+        <h2 id="sos-title" className="sos-title">{title}</h2>
+        <p className="sos-text">{text}</p>
         {!notConfigured && sos.error && <p className="sos-error" role="alert">{errorText(sos.error)}</p>}
         {sos.event && !notConfigured && <NotificationList event={sos.event} />}
         <PhoneFallback message={fallbackMessage} phones={phones} />

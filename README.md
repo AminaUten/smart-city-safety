@@ -40,6 +40,8 @@ and change what you need. Every variable is optional.
 | --- | --- |
 | `npm run dev` / `npm run dev:web` | Web dev server with hot reload |
 | `npm run build:web` | Production web build (`apps/web/dist`) |
+| `npm run build:demo` | Public demo build with no server (browser backend) — see docs/DEPLOYMENT.md → GitHub Pages |
+| `npm run dev:api` / `npm start` | Lumière API (accounts, trusted contacts, SOS) in development / production |
 | `npm run preview:web` | Serve the production build locally |
 | `npm run dev:mobile` | Start Expo (press `i` for iOS simulator, `a` for Android emulator) |
 | `npm run mobile:ios` / `npm run mobile:android` | Start Expo and open a simulator/emulator |
@@ -68,7 +70,10 @@ The app is honest about demo content: it labels it wherever it appears, and the 
 | Street lighting | Not available yet; main streets and nearby safe spots are used as proxies, and the app says so | — |
 | Routing fallback | If routing is off or unreachable: a **straight-line estimate**, dashed, labelled "Estimate only — not a walkable route" | Demo, labelled |
 | AI assistant | Local prepared answers with real nearby-place lookups (English + Russian keywords) | Demo, labelled |
-| Sign-in / SMS | Demo flow. **No SMS is sent**; the code (`0000`) is shown on screen | Demo, labelled |
+| Accounts (sign-up, email code, log in, password recovery) | Lumière API (`apps/api`): scrypt-hashed passwords, 6-digit codes that expire in 10 min, resend cooldown, rate limits. Codes are emailed with Resend when `RESEND_API_KEY` is set; without it (development only) the code is shown on screen, labelled | **Real** with Resend |
+| Trusted contacts | 1 minimum (needed for SOS), 2 maximum, validated, stored on the account in the API database | **Real** |
+| SOS | Big button on the home screen + SOS in the top-right corner; confirmation with a 5-second cancellable countdown; idempotent request (never sent twice); SMS via Twilio to the saved contacts with delivery receipts. Without Twilio the alert is recorded, nothing is claimed as sent, and a labelled "send from my own phone" fallback opens the Messages app | **Real** with Twilio |
+| Public demo link (`npm run build:demo`) | No server: accounts, contacts and SOS run on the built-in browser backend with the same rules. Data stays in each visitor's browser, the email code is shown on screen and **no SMS is sent** — every screen says so | Demo, labelled |
 | Favourites, notes, reviews, profile | Stored on the device (localStorage / AsyncStorage). They survive reloads and app restarts | Local |
 | Reviews from others | A few sample reviews, each tagged "Demo review" | Demo, labelled |
 | Current location | Device GPS. If permission is denied or you are outside Astana, a labelled demo location near Baiterek is used | Real, with fallback |

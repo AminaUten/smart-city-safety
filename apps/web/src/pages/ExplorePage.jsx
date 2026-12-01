@@ -9,6 +9,7 @@ import { PanelPage } from '../components/layout/Panel.jsx';
 import { Button, Chip, Notice, SectionTitle, Skeleton, EmptyState } from '../components/ui/primitives.jsx';
 import { Icon } from '../components/ui/Icon.jsx';
 import { PlaceListItem } from '../components/place/PlaceListItem.jsx';
+import { SosCard } from '../components/sos/Sos.jsx';
 import { locateUser, callNumber } from '../services/platform.js';
 import { useToast } from '../hooks/useToast.jsx';
 
@@ -46,6 +47,9 @@ export function ExplorePage() {
 
   return (
     <PanelPage>
+      {/* SOS first: on phones it must be visible in the collapsed bottom sheet. */}
+      <SosCard />
+
       <div className="hero">
         <p className="hero__eyebrow"><Icon name={themeMode === 'night' ? 'moon' : 'sun'} size={14} /> {greetingForTime()}</p>
         <h1 className="hero__title">{t('app.tagline')}</h1>

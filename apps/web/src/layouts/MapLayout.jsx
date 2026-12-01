@@ -6,7 +6,8 @@ import { SafetyMap } from '../components/map/SafetyMap.jsx';
 import { MapControls, FilterBar } from '../components/map/MapControls.jsx';
 import { PlaceSearch } from '../components/search/PlaceSearch.jsx';
 import { NavTabs, BottomNav } from '../components/layout/Navigation.jsx';
-import { TopBar, DemoBadge, ThemeButton, AvatarButton } from '../components/layout/TopBar.jsx';
+import { TopBar, DemoBadge } from '../components/layout/TopBar.jsx';
+import { SosHeaderButton } from '../components/sos/Sos.jsx';
 import { FlameButton, AssistantPanel } from '../components/assistant/Assistant.jsx';
 import { Logo, LogoMark } from '../components/ui/Logo.jsx';
 import { useIsCompact } from '../hooks/useMediaQuery.js';
@@ -95,12 +96,9 @@ export function MapLayout() {
             <div className="compact-top">
               <span className="compact-top__logo"><LogoMark size={26} /></span>
               <PlaceSearch onSelect={onSearchSelect} placeholder={t('search.placeholderShort')} />
-              <AvatarButton />
+              <SosHeaderButton className="sos-header--compact" />
             </div>
             <FilterBar className="filter-bar--compact" />
-            <div className="compact-tools">
-              <ThemeButton />
-            </div>
             <aside className={`sheet sheet--${sheet.snap} ${sheet.dragging ? 'is-dragging' : ''}`} style={{ height: sheet.heightPx }} aria-label={t('map.panel')}>
               <div className="sheet__handle" {...sheet.handlers} role="button" tabIndex={0} aria-label={t('map.resizePanel')}
                 onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') sheet.setSnap((s) => (s === 'peek' ? 'half' : s === 'half' ? 'full' : 'peek')); }}>
