@@ -1,0 +1,4255 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-30T15:57:26.259Z",
+    "attribution": "Data © OpenStreetMap contributors, ODbL 1.0",
+    "bbox": {
+      "south": 50.98,
+      "west": 71.2,
+      "north": 51.32,
+      "east": 71.75
+    }
+  },
+  "places": [
+    {
+      "id": "landmark-baiterek",
+      "name": "Bayterek",
+      "aliases": [
+        "Bayterek monument",
+        "Байтерек",
+        "Бәйтерек",
+        "Bayterek"
+      ],
+      "category": "landmark",
+      "address": "Aqmeshit street 14, Presidential Palace, Astana",
+      "street": "Aqmeshit street",
+      "houseNumber": "14",
+      "district": "Esil district",
+      "latitude": 51.128286,
+      "longitude": 71.430456,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "monument",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 230401645
+      }
+    },
+    {
+      "id": "landmark-khan-shatyr",
+      "name": "Khan Shatyr",
+      "aliases": [
+        "Khan Shatyr",
+        "Хан Шатыр"
+      ],
+      "category": "shopping",
+      "address": "Turan Avenue 37, Downtown Astana, Astana",
+      "street": "Turan Avenue",
+      "houseNumber": "37",
+      "district": "Nura district",
+      "latitude": 51.132505,
+      "longitude": 71.403861,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "mall",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 460703779
+      }
+    },
+    {
+      "id": "landmark-palace-of-peace",
+      "name": "Palace of Peace and Reconciliation",
+      "aliases": [
+        "Palace of Peace and Reconciliation",
+        "Бейбітшілік және келісім сарайы"
+      ],
+      "category": "landmark",
+      "address": "Tauelsizdik Avenue 57, Saraişyq audany, Astana",
+      "street": "Tauelsizdik Avenue",
+      "houseNumber": "57",
+      "district": "Saraişyq audany",
+      "latitude": 51.123123,
+      "longitude": 71.463456,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "community_centre",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 166197368
+      }
+    },
+    {
+      "id": "landmark-ak-orda",
+      "name": "Ak Orda Presidential Palace",
+      "aliases": [
+        "Ak Orda Presidential Palace",
+        "Ақорда резиденциясы",
+        "Резиденция Акорда"
+      ],
+      "category": "landmark",
+      "address": "Qonaev street, Presidential Palace, Astana",
+      "street": "Qonaev street",
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.125797,
+      "longitude": 71.446351,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "government",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 166198046
+      }
+    },
+    {
+      "id": "landmark-astana-opera",
+      "name": "Astana Opera",
+      "aliases": [
+        "Astana Opera",
+        "Астана Опера"
+      ],
+      "category": "landmark",
+      "address": "Qonaev street 1, Downtown Astana, Astana",
+      "street": "Qonaev street",
+      "houseNumber": "1",
+      "district": "Nura district",
+      "latitude": 51.13546,
+      "longitude": 71.410659,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "theatre",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 917478479
+      }
+    },
+    {
+      "id": "landmark-hazrat-sultan",
+      "name": "Hazrat Sultan Mosque",
+      "aliases": [
+        "Hazrat Sultan Mosque",
+        "Әзірет Сұлтан мешіті",
+        "мечеть \"Хазрет Султан\""
+      ],
+      "category": "landmark",
+      "address": "Rakhimzhan Koshkarbaev avenue 48, Saraişyq audany, Astana",
+      "street": "Rakhimzhan Koshkarbaev avenue",
+      "houseNumber": "48",
+      "district": "Saraişyq audany",
+      "latitude": 51.12545,
+      "longitude": 71.472142,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "place_of_worship",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 240860325
+      }
+    },
+    {
+      "id": "landmark-national-museum",
+      "name": "National Museum of the Republic of Kazakhstan",
+      "aliases": [
+        "National Museum of the Republic of Kazakhstan",
+        "Қазақстан Республикасының Ұлттық Мұражайы",
+        "Национальный музей Республики Казахстан"
+      ],
+      "category": "landmark",
+      "address": "Tauelsizdik Avenue 54, Saraişyq audany, Astana",
+      "street": "Tauelsizdik Avenue",
+      "houseNumber": "54",
+      "district": "Saraişyq audany",
+      "latitude": 51.11823,
+      "longitude": 71.469382,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "museum",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4894937300
+      }
+    },
+    {
+      "id": "landmark-nur-alem",
+      "name": "Alem.ai",
+      "aliases": [
+        "Nur Alem",
+        "Expo 2017 sphere",
+        "Alem.ai",
+        "Alem.ai Международный центр искусственного интеллекта",
+        "Alem.ai Халықаралық Жасанды Интеллект Орталығы"
+      ],
+      "category": "landmark",
+      "address": "Mangilik El Avenue В1, Esil district, Astana",
+      "street": "Mangilik El Avenue",
+      "houseNumber": "В1",
+      "district": "Esil district",
+      "latitude": 51.089233,
+      "longitude": 71.416235,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "yes",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 454857501
+      }
+    },
+    {
+      "id": "landmark-astana-arena",
+      "name": "Astana Arena",
+      "aliases": [
+        "Astana Arena",
+        "Астана Арена"
+      ],
+      "category": "landmark",
+      "address": "Turan Avenue 48, Downtown Astana, Astana",
+      "street": "Turan Avenue",
+      "houseNumber": "48",
+      "district": "Nura district",
+      "latitude": 51.108392,
+      "longitude": 71.402867,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "stadium",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1460088073
+      }
+    },
+    {
+      "id": "landmark-mega-silk-way",
+      "name": "Mega Silk Way",
+      "aliases": [
+        "Mega Silk Way"
+      ],
+      "category": "shopping",
+      "address": "Kabanbay Batyr Avenue 62, Esil district, Astana",
+      "street": "Kabanbay Batyr Avenue",
+      "houseNumber": "62",
+      "district": "Esil district",
+      "latitude": 51.089086,
+      "longitude": 71.407286,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "mall",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 499328514
+      }
+    },
+    {
+      "id": "landmark-keruen",
+      "name": "Keruen",
+      "aliases": [
+        "Keruen",
+        "Керуен"
+      ],
+      "category": "shopping",
+      "address": "Достық көшесі 9, Presidential Palace, Astana",
+      "street": "Достық көшесі",
+      "houseNumber": "9",
+      "district": "Esil district",
+      "latitude": 51.127775,
+      "longitude": 71.425303,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "mall",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 108096984
+      }
+    },
+    {
+      "id": "landmark-presidential-park",
+      "name": "Presidential Park",
+      "aliases": [
+        "Presidential Park",
+        "Президент саябағы",
+        "Президентский парк"
+      ],
+      "category": "park",
+      "address": "Presidential Palace, Astana",
+      "street": null,
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.113513,
+      "longitude": 71.444306,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "park",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 243041606
+      }
+    },
+    {
+      "id": "landmark-lovers-park",
+      "name": "Lovers Park",
+      "aliases": [
+        "Lovers' Park",
+        "Ғашықтар саябағы",
+        "Парк влюблённых",
+        "Lovers Park"
+      ],
+      "category": "park",
+      "address": "Downtown Astana, Astana",
+      "street": null,
+      "houseNumber": null,
+      "district": "Nura district",
+      "latitude": 51.131489,
+      "longitude": 71.409214,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "park",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 37884583
+      }
+    },
+    {
+      "id": "landmark-nurly-zhol",
+      "name": "Nurly Zhol",
+      "aliases": [
+        "Nurly Zhol railway station",
+        "Нұрлы Жол",
+        "Нурлы Жол",
+        "Nurly Zhol"
+      ],
+      "category": "transport",
+      "address": "Мұхамеджан Тынышбайұлы көшесі, Saraişyq audany, Astana",
+      "street": "Мұхамеджан Тынышбайұлы көшесі",
+      "houseNumber": null,
+      "district": "Saraişyq audany",
+      "latitude": 51.112014,
+      "longitude": 71.528866,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1484667027
+      }
+    },
+    {
+      "id": "landmark-astana-1",
+      "name": "Astana-1",
+      "aliases": [
+        "Astana-1 railway station",
+        "Астана-1",
+        "Astana-1"
+      ],
+      "category": "transport",
+      "address": "Гёте көшесі, Агроқалашық, Astana",
+      "street": "Гёте көшесі",
+      "houseNumber": null,
+      "district": "Sarıarqa district",
+      "latitude": 51.195897,
+      "longitude": 71.409987,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4020137343
+      }
+    },
+    {
+      "id": "landmark-airport",
+      "name": "Nursultan Nazarbayev International Airport",
+      "aliases": [
+        "Nursultan Nazarbayev International Airport",
+        "Нұрсұлтан Назарбаев Халықаралық әуежайы",
+        "Международный аэропорт Нурсултан Назарбаев"
+      ],
+      "category": "transport",
+      "address": "Астана айналма жолы, Esil district, Astana",
+      "street": "Астана айналма жолы",
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.025853,
+      "longitude": 71.464198,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "aerodrome",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 507841374
+      }
+    },
+    {
+      "id": "landmark-nazarbayev-university",
+      "name": "Nazarbayev University",
+      "aliases": [
+        "Nazarbayev University",
+        "Назарбаев Университеті",
+        "Назарбаев Университет"
+      ],
+      "category": "education",
+      "address": "Kabanbay Batyr Avenue 53, Nura district, Astana",
+      "street": "Kabanbay Batyr Avenue",
+      "houseNumber": "53",
+      "district": "Nura district",
+      "latitude": 51.092074,
+      "longitude": 71.397648,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "university",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894683
+      }
+    },
+    {
+      "id": "landmark-kazakh-eli",
+      "name": "Kazak Eli Monument",
+      "aliases": [
+        "Kazakh Eli",
+        "Қазақ Елі",
+        "Қазақ елі",
+        "Kazak Eli Monument"
+      ],
+      "category": "landmark",
+      "address": "Independence Square, Saraişyq audany, Astana",
+      "street": "Independence Square",
+      "houseNumber": null,
+      "district": "Saraişyq audany",
+      "latitude": 51.12211,
+      "longitude": 71.469881,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "memorial",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2681623412
+      }
+    },
+    {
+      "id": "landmark-barys-arena",
+      "name": "Barys Arena",
+      "aliases": [
+        "Barys Arena",
+        "Барыс Арена"
+      ],
+      "category": "landmark",
+      "address": "Turan Avenue 57, Downtown Astana, Astana",
+      "street": "Turan Avenue",
+      "houseNumber": "57",
+      "district": "Nura district",
+      "latitude": 51.109216,
+      "longitude": 71.394634,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "stadium",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 663143306
+      }
+    },
+    {
+      "id": "landmark-botanical-garden",
+      "name": "Botanical Garden",
+      "aliases": [
+        "Botanical Garden Astana",
+        "Ботаникалық бақ",
+        "Ботанический сад",
+        "Botanical Garden"
+      ],
+      "category": "park",
+      "address": "Presidential Palace, Astana",
+      "street": null,
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.107546,
+      "longitude": 71.417092,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "park",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1196402246
+      }
+    },
+    {
+      "id": "landmark-abu-dhabi-plaza",
+      "name": "Abu Dhabi Plaza",
+      "aliases": [
+        "Abu Dhabi Plaza"
+      ],
+      "category": "shopping",
+      "address": "Syganak Street 60/5, Presidential Palace, Astana",
+      "street": "Syganak Street",
+      "houseNumber": "60/5",
+      "district": "Esil district",
+      "latitude": 51.122051,
+      "longitude": 71.427963,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "mall",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 762780007
+      }
+    },
+    {
+      "id": "landmark-atameken",
+      "name": "Atameken",
+      "aliases": [
+        "Atameken",
+        "Атамекен"
+      ],
+      "category": "park",
+      "address": "Kabanbay Batyr Avenue, Пригородный, Astana",
+      "street": "Kabanbay Batyr Avenue",
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.041314,
+      "longitude": 71.442213,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1547354178
+      }
+    },
+    {
+      "id": "landmark-eurasian-national-university",
+      "name": "L.N. Gumilyov Eurasian National University Kazakhstan",
+      "aliases": [
+        "Eurasian National University",
+        "Евразийский национальный университет",
+        "Л.Н.Гумилев атындағы Еуразия ұлттық университеті",
+        "Евразийский Национальный Университет им. Льва Николаевича Гумилева",
+        "L.N. Gumilyov Eurasian National University Kazakhstan"
+      ],
+      "category": "education",
+      "address": "Pushkin street, Bayqoñır district, Astana",
+      "street": "Pushkin street",
+      "houseNumber": null,
+      "district": "Bayqoñır district",
+      "latitude": 51.160113,
+      "longitude": 71.464598,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "university",
+      "source": "osm",
+      "osm": {
+        "type": "relation",
+        "id": 13009591
+      }
+    },
+    {
+      "id": "landmark-expo",
+      "name": "EXPO",
+      "aliases": [
+        "Expo Astana",
+        "EXPO",
+        "EXPO 2017",
+        "ЭКСПО",
+        "Expo area"
+      ],
+      "category": "landmark",
+      "address": "Mangilik El Avenue 53/1, Esil district, Astana",
+      "street": "Mangilik El Avenue",
+      "houseNumber": "53/1",
+      "district": "Esil district",
+      "latitude": 51.092799,
+      "longitude": 71.421465,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "exhibition_centre",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 454853233
+      }
+    },
+    {
+      "id": "landmark-asia-park",
+      "name": "Asia Park",
+      "aliases": [
+        "Asia Park",
+        "Азия Парк"
+      ],
+      "category": "shopping",
+      "address": "Kabanbay Batyr Avenue 21, Esil district, Astana",
+      "street": "Kabanbay Batyr Avenue",
+      "houseNumber": "21",
+      "district": "Esil district",
+      "latitude": 51.128062,
+      "longitude": 71.411633,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "mall",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 239713764
+      }
+    },
+    {
+      "id": "landmark-triathlon-park",
+      "name": "Triathlon park",
+      "aliases": [
+        "Triathlon Park",
+        "Триатлон саябағы",
+        "Триатлон парк",
+        "Triathlon park"
+      ],
+      "category": "park",
+      "address": "Almaty District, Astana",
+      "street": null,
+      "houseNumber": null,
+      "district": "Almaty District",
+      "latitude": 51.136043,
+      "longitude": 71.450001,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "park",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1363058986
+      }
+    },
+    {
+      "id": "landmark-nurzhol-boulevard",
+      "name": "Nurzhol Boulevard",
+      "aliases": [
+        "Nurzhol Boulevard",
+        "Нуржол бульвар",
+        "Нұржол бульвары",
+        "Нұржол желекжолы",
+        "бульвар Нуржол",
+        "Сулы-жасыл бульвар"
+      ],
+      "category": "landmark",
+      "address": "Nurzhol Boulevard, Presidential Palace, Astana",
+      "street": "Nurzhol Boulevard",
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.129021,
+      "longitude": 71.422841,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "residential",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 230358843
+      }
+    },
+    {
+      "id": "landmark-mangilik-el-avenue",
+      "name": "Mangilik El Avenue",
+      "aliases": [
+        "Mangilik El Avenue",
+        "Мәңгілік Ел даңғылы",
+        "проспект Мангилик Ел",
+        "Мәңгілік ели"
+      ],
+      "category": "street",
+      "address": "Mangilik El Avenue, Esil district, Astana",
+      "street": "Mangilik El Avenue",
+      "houseNumber": null,
+      "district": "Esil district",
+      "latitude": 51.073316,
+      "longitude": 71.41903,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "secondary",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 501197215
+      }
+    },
+    {
+      "id": "osm-node-1698389965",
+      "name": "МДС Сервис",
+      "aliases": [
+        "МДС Сервис"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.15391,
+      "longitude": 71.436516,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+71712567778",
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 1698389965
+      }
+    },
+    {
+      "id": "osm-node-2671197590",
+      "name": "Шипагер",
+      "aliases": [
+        "Шипагер"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.083359,
+      "longitude": 71.413532,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2671197590
+      }
+    },
+    {
+      "id": "osm-node-4601151592",
+      "name": "КДЛ Олимп",
+      "aliases": [
+        "КДЛ Олимп"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.157637,
+      "longitude": 71.475391,
+      "openingHours": "Mo-Fr 07:00-18:00; Sa 08:00-13:00",
+      "open24h": false,
+      "phone": "597969",
+      "website": "https://www.kdl.kz/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4601151592
+      }
+    },
+    {
+      "id": "osm-node-4890275076",
+      "name": "№1 көпбейінді қалалық аурухана",
+      "aliases": [
+        "№1 көпбейінді қалалық аурухана",
+        "Многопрофильная городская детская больница №1"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.149015,
+      "longitude": 71.455237,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4890275076
+      }
+    },
+    {
+      "id": "osm-node-4914174855",
+      "name": "ҚР ҰҚК емханасы бар орталық әскери госпиталі",
+      "aliases": [
+        "ҚР ҰҚК емханасы бар орталық әскери госпиталі",
+        "Центральный военный госпиталь с поликлиникой КНБ РК"
+      ],
+      "category": "medical",
+      "address": "Мәскеу көшесі 37/1, Astana",
+      "street": "Мәскеу көшесі",
+      "houseNumber": "37/1",
+      "latitude": 51.183814,
+      "longitude": 71.413476,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4914174855
+      }
+    },
+    {
+      "id": "osm-node-4938764788",
+      "name": "Городская поликлиника №14",
+      "aliases": [
+        "Городская поликлиника №14"
+      ],
+      "category": "medical",
+      "address": "Жеңіс даңғылы 81, Astana",
+      "street": "Жеңіс даңғылы",
+      "houseNumber": "81",
+      "latitude": 51.189694,
+      "longitude": 71.40649,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+77172394653",
+      "website": "https://med-emer.kz/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4938764788
+      }
+    },
+    {
+      "id": "osm-node-5768062596",
+      "name": "Противотуберкулезный диспансер",
+      "aliases": [
+        "Противотуберкулезный диспансер"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.161042,
+      "longitude": 71.606993,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5768062596
+      }
+    },
+    {
+      "id": "osm-node-7543846886",
+      "name": "Медцентр \"Достык\"",
+      "aliases": [
+        "Медцентр \"Достык\""
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.190191,
+      "longitude": 71.480356,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7543846886
+      }
+    },
+    {
+      "id": "osm-node-11563338671",
+      "name": "Городской центр фтизиопульмонологии",
+      "aliases": [
+        "Городской центр фтизиопульмонологии"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.160563,
+      "longitude": 71.606352,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 11563338671
+      }
+    },
+    {
+      "id": "osm-node-13713634837",
+      "name": "Жанұя",
+      "aliases": [
+        "Жанұя"
+      ],
+      "category": "medical",
+      "address": "Әбікен Бектұров көшесі 4, Astana",
+      "street": "Әбікен Бектұров көшесі",
+      "houseNumber": "4",
+      "latitude": 51.120643,
+      "longitude": 71.398005,
+      "openingHours": "Mo-Fr 08:00-20:00",
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13713634837
+      }
+    },
+    {
+      "id": "osm-way-113104589",
+      "name": "Ұлттық ғылыми медициналық орталықтың",
+      "aliases": [
+        "Ұлттық ғылыми медициналық орталықтың",
+        "Национальный научный медицинский центр"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.148593,
+      "longitude": 71.495352,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "8 (7172) 57-78-23",
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 113104589
+      }
+    },
+    {
+      "id": "osm-way-258781121",
+      "name": "Қазақстан Республикасы Президенті Іс Басқармасының Медициналық орталығы",
+      "aliases": [
+        "Қазақстан Республикасы Президенті Іс Басқармасының Медициналық орталығы"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.076203,
+      "longitude": 71.424171,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 258781121
+      }
+    },
+    {
+      "id": "osm-way-258797368",
+      "name": "Ана мен бала ұлттық ғылыми орталығы",
+      "aliases": [
+        "Ана мен бала ұлттық ғылыми орталығы",
+        "Национальный научный центр материнства и детства",
+        "​University Medical Center"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.124705,
+      "longitude": 71.406803,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 258797368
+      }
+    },
+    {
+      "id": "osm-way-424894638",
+      "name": "№ 3 көпбейінді қалалық балалар ауруханасы",
+      "aliases": [
+        "№ 3 көпбейінді қалалық балалар ауруханасы",
+        "Многопрофильная городская детская больница №3"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.082865,
+      "longitude": 71.419385,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (7172) 25-90-53;+7 (7172) 56-13-59;+7 (7172) 25-96-52",
+      "website": "http://mgdb-3.kz/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894638
+      }
+    },
+    {
+      "id": "osm-way-424894649",
+      "name": "№2 көпбейінді қалалық аурухана",
+      "aliases": [
+        "№2 көпбейінді қалалық аурухана",
+        "Городская многопрофильная больница №2"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.084139,
+      "longitude": 71.409154,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+7 7172 577225",
+      "website": "http://astanaclinic.kz/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894649
+      }
+    },
+    {
+      "id": "osm-way-424894690",
+      "name": "Ұлттық нейрохирургия орталығы",
+      "aliases": [
+        "Ұлттық нейрохирургия орталығы",
+        "Национальный центр нейрохирургии"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.121832,
+      "longitude": 71.407751,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894690
+      }
+    },
+    {
+      "id": "osm-way-424894691",
+      "name": "Ұлттық ғылыми кардиохирургия орталығы",
+      "aliases": [
+        "Ұлттық ғылыми кардиохирургия орталығы",
+        "Национальный научный кардиохирургтческий центр"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.11854,
+      "longitude": 71.404038,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894691
+      }
+    },
+    {
+      "id": "osm-way-424894698",
+      "name": "Республикалық балаларды оңалту орталығы",
+      "aliases": [
+        "Республикалық балаларды оңалту орталығы",
+        "Республиканский детский реабилитационный центр"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.120221,
+      "longitude": 71.404949,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894698
+      }
+    },
+    {
+      "id": "osm-way-424894706",
+      "name": "Ұлттық ғылыми онкология орталығы",
+      "aliases": [
+        "Ұлттық ғылыми онкология орталығы",
+        "Национальный научный онкологический центр"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.118773,
+      "longitude": 71.407268,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 424894706
+      }
+    },
+    {
+      "id": "osm-way-427773095",
+      "name": "Емханасы бар орталық госпиталь",
+      "aliases": [
+        "Емханасы бар орталық госпиталь",
+        "Центральный госпиталь с поликлиникой",
+        "Қазақстан Республикасы Ішкі істер министрлігі"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.083653,
+      "longitude": 71.402912,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 427773095
+      }
+    },
+    {
+      "id": "osm-way-1454343250",
+      "name": "Балалар кардиохирургиялық орталығы",
+      "aliases": [
+        "Балалар кардиохирургиялық орталығы",
+        "Детский кардиохирургический центр"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.12672,
+      "longitude": 71.412001,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1454343250
+      }
+    },
+    {
+      "id": "osm-way-1455976036",
+      "name": "Қазақстан Республикасы Президентінің Іс Басқармасы Медициналық орталығының ауруханасы",
+      "aliases": [
+        "Қазақстан Республикасы Президентінің Іс Басқармасы Медициналық орталығының ауруханасы",
+        "Больница Медицинского центра Управления Делами Президента Республики Казахстан"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.07629,
+      "longitude": 71.429327,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1455976036
+      }
+    },
+    {
+      "id": "osm-way-1455980749",
+      "name": "Қалалық психикалық денсаулық орталығы",
+      "aliases": [
+        "Қалалық психикалық денсаулық орталығы",
+        "Городской центр психического здоровья",
+        "Астана қаласының Қоғамдық денсаулық сақтау басқармасы"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.081526,
+      "longitude": 71.415175,
+      "openingHours": "Mo-Sa 08:00-17:00",
+      "open24h": false,
+      "phone": "+7 (7172) 33-14-06 (регистратура)",
+      "website": "https://www.cmsr.kz/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1455980749
+      }
+    },
+    {
+      "id": "osm-way-1461478844",
+      "name": "№1 перинаталдық орталық",
+      "aliases": [
+        "№1 перинаталдық орталық",
+        "Перинатальный центр №1"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.083741,
+      "longitude": 71.412787,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1461478844
+      }
+    },
+    {
+      "id": "osm-way-1513435694",
+      "name": "№2 көпбейінді қалалық балалар ауруханасы",
+      "aliases": [
+        "№2 көпбейінді қалалық балалар ауруханасы",
+        "Многопрофильная городская детская больница №2"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.140491,
+      "longitude": 71.52814,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+7 7172 70-97-86",
+      "website": "http://www.gdb2astana.kz/index.php/ru/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1513435694
+      }
+    },
+    {
+      "id": "osm-way-1513435702",
+      "name": "Академик Н.Ж. Батпенов атындағы Ұлттық ғылыми травматология және ортопедия орталығы",
+      "aliases": [
+        "Академик Н.Ж. Батпенов атындағы Ұлттық ғылыми травматология және ортопедия орталығы",
+        "Национальный научный центр травматологии и ортопедии имени академика Н.Д. Батпенова"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.159788,
+      "longitude": 71.47882,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1513435702
+      }
+    },
+    {
+      "id": "osm-way-1529916154",
+      "name": "№2 көпбейінді облыстық ауруханасы",
+      "aliases": [
+        "№2 көпбейінді облыстық ауруханасы",
+        "Многопрофильная областная больница №2"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.162817,
+      "longitude": 71.496111,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1529916154
+      }
+    },
+    {
+      "id": "osm-relation-20679172",
+      "name": "№3 көпбейінді қалалық аурухана",
+      "aliases": [
+        "№3 көпбейінді қалалық аурухана",
+        "Многопрофильной городской больницы №3"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.182921,
+      "longitude": 71.417415,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+7 7172 395819;+7 7172 395739",
+      "website": "http://pc3-astana.kz/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "relation",
+        "id": 20679172
+      }
+    },
+    {
+      "id": "osm-relation-20682807",
+      "name": "№1 көпбейінді қалалық аурухана",
+      "aliases": [
+        "№1 көпбейінді қалалық аурухана",
+        "Многопрофильная городская больница №1"
+      ],
+      "category": "medical",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.145979,
+      "longitude": 71.492401,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+7 7172 23 16 01",
+      "website": "http://www.auruhana1.kz/index.php/ru/",
+      "kind": "hospital",
+      "source": "osm",
+      "osm": {
+        "type": "relation",
+        "id": 20682807
+      }
+    },
+    {
+      "id": "osm-node-4163502590",
+      "name": "24/7 Pharmacy",
+      "aliases": [],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.196477,
+      "longitude": 71.392895,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4163502590
+      }
+    },
+    {
+      "id": "osm-node-4519247291",
+      "name": "Мизам",
+      "aliases": [
+        "Мизам"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.182921,
+      "longitude": 71.376502,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (7172) 28-98-97",
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4519247291
+      }
+    },
+    {
+      "id": "osm-node-4769436123",
+      "name": "Аптека Пульс",
+      "aliases": [
+        "Аптека Пульс"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.114214,
+      "longitude": 71.416678,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "299250",
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4769436123
+      }
+    },
+    {
+      "id": "osm-node-4965763128",
+      "name": "Еврофарма Аптека №85",
+      "aliases": [
+        "Еврофарма Аптека №85"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.145894,
+      "longitude": 71.527274,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+77172542899",
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4965763128
+      }
+    },
+    {
+      "id": "osm-node-4966002804",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.129071,
+      "longitude": 71.437638,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 2547;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4966002804
+      }
+    },
+    {
+      "id": "osm-node-5195741463",
+      "name": "24/7 Pharmacy",
+      "aliases": [],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.150256,
+      "longitude": 71.455971,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5195741463
+      }
+    },
+    {
+      "id": "osm-node-5913484485",
+      "name": "Еврофарма",
+      "aliases": [
+        "Еврофарма",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.142358,
+      "longitude": 71.474514,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 1931;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5913484485
+      }
+    },
+    {
+      "id": "osm-node-5974548587",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.14129,
+      "longitude": 71.484133,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 1892;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5974548587
+      }
+    },
+    {
+      "id": "osm-node-6079716385",
+      "name": "Астана — Фарма",
+      "aliases": [
+        "Астана — Фарма"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.198095,
+      "longitude": 71.393314,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 7172 383509",
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 6079716385
+      }
+    },
+    {
+      "id": "osm-node-7138756587",
+      "name": "Fenix",
+      "aliases": [
+        "Феникс",
+        "Fenix"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.159533,
+      "longitude": 71.428602,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (717) 243-95-57",
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7138756587
+      }
+    },
+    {
+      "id": "osm-node-7138773788",
+      "name": "Fenix Pharmacy",
+      "aliases": [
+        "Феникс Аптека",
+        "Феникс",
+        "Fenix Pharmacy",
+        "Феникс ФК"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.157951,
+      "longitude": 71.429783,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+77172253055",
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7138773788
+      }
+    },
+    {
+      "id": "osm-node-7887234282",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.166174,
+      "longitude": 71.430363,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 2643;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887234282
+      }
+    },
+    {
+      "id": "osm-node-7887234283",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.114367,
+      "longitude": 71.432801,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 2801;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887234283
+      }
+    },
+    {
+      "id": "osm-node-7887242142",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.158262,
+      "longitude": 71.505024,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 2542;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887242142
+      }
+    },
+    {
+      "id": "osm-node-7887246434",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.135946,
+      "longitude": 71.422432,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 1918;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887246434
+      }
+    },
+    {
+      "id": "osm-node-7887246440",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.122039,
+      "longitude": 71.418986,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 2516;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887246440
+      }
+    },
+    {
+      "id": "osm-node-7887246442",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.097159,
+      "longitude": 71.40907,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 1986;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887246442
+      }
+    },
+    {
+      "id": "osm-node-7887246443",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK NIET GROUP"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.093803,
+      "longitude": 71.425497,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 604 1938;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 7887246443
+      }
+    },
+    {
+      "id": "osm-node-8237697376",
+      "name": "Europharma",
+      "aliases": [
+        "Europharma",
+        "AK Niet Group"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.128159,
+      "longitude": 71.411809,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 302 0119;3303",
+      "website": "https://europharma.kz/",
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 8237697376
+      }
+    },
+    {
+      "id": "osm-node-11131467430",
+      "name": "Биосфера",
+      "aliases": [
+        "Биосфера"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.17112,
+      "longitude": 71.421815,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 11131467430
+      }
+    },
+    {
+      "id": "osm-node-11149613014",
+      "name": "Альфа мед",
+      "aliases": [
+        "Альфа мед"
+      ],
+      "category": "pharmacy",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.168656,
+      "longitude": 71.407836,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 11149613014
+      }
+    },
+    {
+      "id": "osm-node-14248702073",
+      "name": "Джеми",
+      "aliases": [
+        "Джеми"
+      ],
+      "category": "pharmacy",
+      "address": "Қорғалжын тас жолы 4, Astana",
+      "street": "Қорғалжын тас жолы",
+      "houseNumber": "4",
+      "latitude": 51.148301,
+      "longitude": 71.393705,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "pharmacy",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 14248702073
+      }
+    },
+    {
+      "id": "osm-node-4133836392",
+      "name": "Дастаркан",
+      "aliases": [
+        "Дастаркан"
+      ],
+      "category": "open24",
+      "address": "Сығанақ көшесі 10, Astana",
+      "street": "Сығанақ көшесі",
+      "houseNumber": "10",
+      "latitude": 51.123553,
+      "longitude": 71.421955,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4133836392
+      }
+    },
+    {
+      "id": "osm-node-4361681890",
+      "name": "Kazakh food",
+      "aliases": [
+        "Kazakh food",
+        "Бешбармақия",
+        "Шымкент-Теxас"
+      ],
+      "category": "open24",
+      "address": "улица Коктал, Astana",
+      "street": "улица Коктал",
+      "houseNumber": null,
+      "latitude": 51.190057,
+      "longitude": 71.344564,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "87014705568",
+      "website": "http://www.beshbarmak.kz",
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4361681890
+      }
+    },
+    {
+      "id": "osm-node-4632918092",
+      "name": "Домашний продукт",
+      "aliases": [
+        "Домашний продукт"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.162782,
+      "longitude": 71.466493,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": "http://domprod.kz",
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4632918092
+      }
+    },
+    {
+      "id": "osm-node-5195741477",
+      "name": "Coffee BOOM",
+      "aliases": [
+        "Coffee BOOM"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.15042,
+      "longitude": 71.457812,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5195741477
+      }
+    },
+    {
+      "id": "osm-node-5207229321",
+      "name": "У Аркадия",
+      "aliases": [
+        "У Аркадия"
+      ],
+      "category": "open24",
+      "address": "Қарасай Батыр көшесі 2/1, Astana",
+      "street": "Қарасай Батыр көшесі",
+      "houseNumber": "2/1",
+      "latitude": 51.195101,
+      "longitude": 71.404293,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5207229321
+      }
+    },
+    {
+      "id": "osm-node-6494912583",
+      "name": "Coffee Like",
+      "aliases": [
+        "Coffee Like",
+        "\"South Union\""
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.162559,
+      "longitude": 71.451564,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 341 2908292;+7 800 3334130",
+      "website": "https://coffee-like.com/",
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 6494912583
+      }
+    },
+    {
+      "id": "osm-node-10976892637",
+      "name": "Starbucks",
+      "aliases": [
+        "Starbucks",
+        "\"Shaya Kazakhstan\""
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.026821,
+      "longitude": 71.461314,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 727 339 9860;+7 800 0802185",
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 10976892637
+      }
+    },
+    {
+      "id": "osm-node-11171945111",
+      "name": "SF",
+      "aliases": [
+        "SF"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.168116,
+      "longitude": 71.412983,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 11171945111
+      }
+    },
+    {
+      "id": "osm-node-11925892164",
+      "name": "Tary",
+      "aliases": [
+        "Tary"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.100868,
+      "longitude": 71.428154,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 747 464 7101",
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 11925892164
+      }
+    },
+    {
+      "id": "osm-node-12093503913",
+      "name": "Bauyrdaq",
+      "aliases": [
+        "Bauyrdaq"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.180844,
+      "longitude": 71.409307,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 12093503913
+      }
+    },
+    {
+      "id": "osm-way-1333795504",
+      "name": "Coffee Original",
+      "aliases": [
+        "Coffee Original"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.166224,
+      "longitude": 71.426723,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": "https://coffee-original-7.kamiqr.com/menu/at-place/list",
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1333795504
+      }
+    },
+    {
+      "id": "osm-way-1337736026",
+      "name": "Zebra Coffee",
+      "aliases": [
+        "Zebra Coffee"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.163322,
+      "longitude": 71.430806,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1337736026
+      }
+    },
+    {
+      "id": "osm-way-1395465867",
+      "name": "Estet Coffee",
+      "aliases": [
+        "Estet Coffee"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.175031,
+      "longitude": 71.407578,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "cafe",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1395465867
+      }
+    },
+    {
+      "id": "osm-node-2540818469",
+      "name": "Өскен Өңір",
+      "aliases": [
+        "Өскен Өңір"
+      ],
+      "category": "open24",
+      "address": "Достық көшесі 12, Astana",
+      "street": "Достық көшесі",
+      "houseNumber": "12",
+      "latitude": 51.126287,
+      "longitude": 71.424471,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2540818469
+      }
+    },
+    {
+      "id": "osm-node-2641242232",
+      "name": "KazMunayGas",
+      "aliases": [
+        "КазМунайГаз",
+        "ҚазМұнайГаз",
+        "KazMunayGas"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.261992,
+      "longitude": 71.370116,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (7172) 43-62-40",
+      "website": "https://www.azskmg.kz/ru/",
+      "kind": "fuel",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2641242232
+      }
+    },
+    {
+      "id": "osm-node-2645257126",
+      "name": "KazMunayGas",
+      "aliases": [
+        "КазМунайГаз",
+        "ҚазМұнайГаз",
+        "KazMunayGas"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.213582,
+      "longitude": 71.512425,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (7172) 49-08-37",
+      "website": "https://www.azskmg.kz/ru/",
+      "kind": "fuel",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2645257126
+      }
+    },
+    {
+      "id": "osm-node-4061613192",
+      "name": "KazMunayGas",
+      "aliases": [
+        "КазМунайГаз",
+        "ҚазМұнайГаз",
+        "KazMunayGas"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.176091,
+      "longitude": 71.487117,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (7172) 49-15-38",
+      "website": "https://www.azskmg.kz/ru/",
+      "kind": "fuel",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4061613192
+      }
+    },
+    {
+      "id": "osm-node-4165960289",
+      "name": "Пунар",
+      "aliases": [
+        "Пунар"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.19305,
+      "longitude": 71.37732,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4165960289
+      }
+    },
+    {
+      "id": "osm-node-4165982289",
+      "name": "Адиль",
+      "aliases": [
+        "Адиль"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.193737,
+      "longitude": 71.385852,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4165982289
+      }
+    },
+    {
+      "id": "osm-node-4234202990",
+      "name": "Мөлдiр",
+      "aliases": [
+        "Мөлдiр"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.192839,
+      "longitude": 71.388162,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4234202990
+      }
+    },
+    {
+      "id": "osm-node-4379526396",
+      "name": "Нур",
+      "aliases": [
+        "Нур"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.154028,
+      "longitude": 71.445524,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4379526396
+      }
+    },
+    {
+      "id": "osm-node-4421941590",
+      "name": "Надежда",
+      "aliases": [
+        "Надежда",
+        "Хабаев Р.Х."
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.19319,
+      "longitude": 71.377947,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4421941590
+      }
+    },
+    {
+      "id": "osm-node-4511623389",
+      "name": "Зекен-Ана",
+      "aliases": [
+        "Зекен-Ана"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.184671,
+      "longitude": 71.380181,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+77072855552",
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4511623389
+      }
+    },
+    {
+      "id": "osm-node-4512574890",
+      "name": "Махаббат",
+      "aliases": [
+        "Махаббат"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.204706,
+      "longitude": 71.378299,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4512574890
+      }
+    },
+    {
+      "id": "osm-node-4936512722",
+      "name": "ESIL",
+      "aliases": [
+        "ESIL"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.117062,
+      "longitude": 71.433933,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4936512722
+      }
+    },
+    {
+      "id": "osm-node-6079833190",
+      "name": "Оқжетпес",
+      "aliases": [
+        "Оқжетпес"
+      ],
+      "category": "open24",
+      "address": "Жалын 53А, Astana",
+      "street": "Жалын",
+      "houseNumber": "53А",
+      "latitude": 51.192592,
+      "longitude": 71.380156,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 701 673 95 79",
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 6079833190
+      }
+    },
+    {
+      "id": "osm-node-12146094340",
+      "name": "Бәрібар",
+      "aliases": [
+        "Бәрібар"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.157552,
+      "longitude": 71.429006,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 12146094340
+      }
+    },
+    {
+      "id": "osm-node-12367530218",
+      "name": "Jaz Duken",
+      "aliases": [
+        "Jaz Duken"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.164349,
+      "longitude": 71.439056,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 12367530218
+      }
+    },
+    {
+      "id": "osm-node-12973411247",
+      "name": "many",
+      "aliases": [
+        "many"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.141293,
+      "longitude": 71.423386,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 12973411247
+      }
+    },
+    {
+      "id": "osm-node-13148681381",
+      "name": "Ақсуат",
+      "aliases": [
+        "Ақсуат"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.163681,
+      "longitude": 71.458147,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13148681381
+      }
+    },
+    {
+      "id": "osm-node-13273711189",
+      "name": "Алия",
+      "aliases": [
+        "Алия"
+      ],
+      "category": "open24",
+      "address": "Жақып Омаров көшесі 47А, Astana",
+      "street": "Жақып Омаров көшесі",
+      "houseNumber": "47А",
+      "latitude": 51.168113,
+      "longitude": 71.411267,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13273711189
+      }
+    },
+    {
+      "id": "osm-node-14270647803",
+      "name": "Satti",
+      "aliases": [
+        "Satti"
+      ],
+      "category": "open24",
+      "address": "улица Максута Нарикбаева 9, Astana",
+      "street": "улица Максута Нарикбаева",
+      "houseNumber": "9",
+      "latitude": 51.146722,
+      "longitude": 71.381798,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 14270647803
+      }
+    },
+    {
+      "id": "osm-way-258563202",
+      "name": "Ideal",
+      "aliases": [
+        "Ideal"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.191725,
+      "longitude": 71.40989,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "convenience",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 258563202
+      }
+    },
+    {
+      "id": "osm-node-4893199031",
+      "name": "Magnum",
+      "aliases": [
+        "Magnum",
+        "Магнум",
+        "ТОО «Magnum Cash&Carry»"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.172333,
+      "longitude": 71.439878,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "7766",
+      "website": "https://magnum.kz/",
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4893199031
+      }
+    },
+    {
+      "id": "osm-node-5775306368",
+      "name": "Magnum",
+      "aliases": [
+        "Magnum",
+        "Магнум",
+        "ТОО «Magnum Cash&Carry»"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.14478,
+      "longitude": 71.526395,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "7766",
+      "website": "https://magnum.kz/",
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5775306368
+      }
+    },
+    {
+      "id": "osm-node-5890179088",
+      "name": "Апрель",
+      "aliases": [
+        "Апрель"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.169906,
+      "longitude": 71.414897,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5890179088
+      }
+    },
+    {
+      "id": "osm-node-9504445860",
+      "name": "Small",
+      "aliases": [
+        "Small",
+        "Скиф Трейд"
+      ],
+      "category": "open24",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.096537,
+      "longitude": 71.391872,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 800 0707170",
+      "website": "https://small.kz",
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 9504445860
+      }
+    },
+    {
+      "id": "osm-node-14104638901",
+      "name": "Gala Mart Express",
+      "aliases": [
+        "Gala Mart Express"
+      ],
+      "category": "open24",
+      "address": "Хусейн бен Талал көшесі 41/1, Astana",
+      "street": "Хусейн бен Талал көшесі",
+      "houseNumber": "41/1",
+      "latitude": 51.079017,
+      "longitude": 71.43369,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": null,
+      "website": null,
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 14104638901
+      }
+    },
+    {
+      "id": "osm-way-39361955",
+      "name": "Magnum",
+      "aliases": [
+        "Magnum",
+        "Магнум",
+        "«Magnum Cash&Carry» ЖШС"
+      ],
+      "category": "open24",
+      "address": "Шоқан Уәлиханов көшесі 20, Astana",
+      "street": "Шоқан Уәлиханов көшесі",
+      "houseNumber": "20",
+      "latitude": 51.172223,
+      "longitude": 71.439942,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "7766",
+      "website": null,
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 39361955
+      }
+    },
+    {
+      "id": "osm-way-763945101",
+      "name": "Magnum",
+      "aliases": [
+        "Magnum",
+        "ТОО «Magnum Cash&Carry»"
+      ],
+      "category": "open24",
+      "address": "Тұран даңғылы 55Д, Astana",
+      "street": "Тұран даңғылы",
+      "houseNumber": "55Д",
+      "latitude": 51.114785,
+      "longitude": 71.398025,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "7766",
+      "website": "https://magnum.kz/",
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 763945101
+      }
+    },
+    {
+      "id": "osm-way-918112860",
+      "name": "Small",
+      "aliases": [
+        "Small",
+        "Скиф Трейд"
+      ],
+      "category": "open24",
+      "address": "Шыңғыс Айтматов көшесі 44, Astana",
+      "street": "Шыңғыс Айтматов көшесі",
+      "houseNumber": "44",
+      "latitude": 51.14896,
+      "longitude": 71.370559,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 800 0707170",
+      "website": "https://small.kz/",
+      "kind": "supermarket",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 918112860
+      }
+    },
+    {
+      "id": "osm-node-3803357022",
+      "name": "Сороковая",
+      "aliases": [
+        "Сороковая"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.143521,
+      "longitude": 71.562674,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 3803357022
+      }
+    },
+    {
+      "id": "osm-node-3805439410",
+      "name": "№39-темір жол айрығы",
+      "aliases": [
+        "№39-темір жол айрығы",
+        "Разъезд 39"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.236405,
+      "longitude": 71.360676,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 3805439410
+      }
+    },
+    {
+      "id": "osm-node-4903096258",
+      "name": "Автобусный парк №3",
+      "aliases": [
+        "Автобусный парк №3"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.196585,
+      "longitude": 71.469948,
+      "openingHours": null,
+      "open24h": false,
+      "phone": "+7(7172) 53-17-52, 53-17-54",
+      "website": null,
+      "kind": "bus_station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4903096258
+      }
+    },
+    {
+      "id": "osm-node-13081694249",
+      "name": "Airport",
+      "aliases": [
+        "Әуежай",
+        "Аэропорт",
+        "Airport",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.027997,
+      "longitude": 71.458778,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13081694249
+      }
+    },
+    {
+      "id": "osm-node-13081694250",
+      "name": "Atameken",
+      "aliases": [
+        "Атамекен",
+        "Atameken",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.041311,
+      "longitude": 71.442202,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13081694250
+      }
+    },
+    {
+      "id": "osm-node-13081694251",
+      "name": "Yesil",
+      "aliases": [
+        "Есіл",
+        "Есиль",
+        "Yesil",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.04903,
+      "longitude": 71.429859,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13081694251
+      }
+    },
+    {
+      "id": "osm-node-13081694254",
+      "name": "Nura",
+      "aliases": [
+        "Нұра",
+        "Нура",
+        "Nura",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.081089,
+      "longitude": 71.400038,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13081694254
+      }
+    },
+    {
+      "id": "osm-node-13609020681",
+      "name": "Mangilik El",
+      "aliases": [
+        "Мәңгілік Ел",
+        "Мангилик Ел",
+        "Mangilik El",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.055909,
+      "longitude": 71.418701,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13609020681
+      }
+    },
+    {
+      "id": "osm-node-13609204280",
+      "name": "Martial Arts Centre",
+      "aliases": [
+        "Жекпе Жек Сарайы",
+        "Дворец Единобортсв",
+        "Martial Arts Centre",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.114558,
+      "longitude": 71.411596,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13609204280
+      }
+    },
+    {
+      "id": "osm-node-13609204293",
+      "name": "Astana Arena",
+      "aliases": [
+        "Астана Арена",
+        "Astana Arena",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.106154,
+      "longitude": 71.409029,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13609204293
+      }
+    },
+    {
+      "id": "osm-node-13609204300",
+      "name": "Uly Dala",
+      "aliases": [
+        "Ұлы Дала",
+        "Улы Дала",
+        "Uly Dala",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.099955,
+      "longitude": 71.406817,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13609204300
+      }
+    },
+    {
+      "id": "osm-node-13609226005",
+      "name": "University",
+      "aliases": [
+        "Университет",
+        "University",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Қабанбай Батыр даңғылы, Astana",
+      "street": "Қабанбай Батыр даңғылы",
+      "houseNumber": null,
+      "latitude": 51.088777,
+      "longitude": 71.402794,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13609226005
+      }
+    },
+    {
+      "id": "osm-node-13609226040",
+      "name": "Astana Zhuldyzy",
+      "aliases": [
+        "Астана Жұлдызы",
+        "Астана Жулдызы",
+        "Astana Zhuldyzy",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.075133,
+      "longitude": 71.397938,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13609226040
+      }
+    },
+    {
+      "id": "osm-node-13612447905",
+      "name": "Nurly Zhol",
+      "aliases": [
+        "Нұрлы Жол",
+        "Нурлы Жол",
+        "Nurly Zhol",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.111978,
+      "longitude": 71.528852,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447905
+      }
+    },
+    {
+      "id": "osm-node-13612447920",
+      "name": "Zhibek Zholy",
+      "aliases": [
+        "Жібек Жолы",
+        "Жибек Жолы",
+        "Zhibek Zholy",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.109457,
+      "longitude": 71.51607,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447920
+      }
+    },
+    {
+      "id": "osm-node-13612447929",
+      "name": "Mynjyldyk Alley",
+      "aliases": [
+        "Мыңжылдық Аллеясы",
+        "Аллея Мынжылдык",
+        "Mynjyldyk Alley",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.112336,
+      "longitude": 71.498298,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447929
+      }
+    },
+    {
+      "id": "osm-node-13612447946",
+      "name": "Theatre",
+      "aliases": [
+        "Театр",
+        "Theatre",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.115004,
+      "longitude": 71.481203,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447946
+      }
+    },
+    {
+      "id": "osm-node-13612447948",
+      "name": "National Museum",
+      "aliases": [
+        "Ұлттық Мұражай",
+        "Национальный Музей",
+        "National Museum",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.117013,
+      "longitude": 71.468385,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447948
+      }
+    },
+    {
+      "id": "osm-node-13612447971",
+      "name": "House of Ministries",
+      "aliases": [
+        "Министрліктер Үйі",
+        "Дом Министерств",
+        "House of Ministries",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.12213,
+      "longitude": 71.437467,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447971
+      }
+    },
+    {
+      "id": "osm-node-13612447987",
+      "name": "Baiterek",
+      "aliases": [
+        "Бәйтерек",
+        "Байтерек",
+        "Baiterek",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.12321,
+      "longitude": 71.42879,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612447987
+      }
+    },
+    {
+      "id": "osm-node-13612448021",
+      "name": "Syganak",
+      "aliases": [
+        "Сығанақ",
+        "Сыганак",
+        "Syganak",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.122039,
+      "longitude": 71.413127,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13612448021
+      }
+    },
+    {
+      "id": "osm-node-13676555260",
+      "name": "Астана Нұрлы-Жол",
+      "aliases": [
+        "Астана Нұрлы-Жол",
+        "Нурлы Жол",
+        "КТЖ"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.112452,
+      "longitude": 71.53177,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 13676555260
+      }
+    },
+    {
+      "id": "osm-way-24805340",
+      "name": "Saparjai Bus Terminal",
+      "aliases": [
+        "Сапаржай автовокзалы",
+        "Автовокзал Сапаржай",
+        "Saparjai Bus Terminal"
+      ],
+      "category": "transport",
+      "address": "Гёте көшесі 5, Astana",
+      "street": "Гёте көшесі",
+      "houseNumber": "5",
+      "latitude": 51.194057,
+      "longitude": 71.411761,
+      "openingHours": "24/7",
+      "open24h": true,
+      "phone": "+7 (7172) 38-34-06",
+      "website": "https://saparzhai.kz/",
+      "kind": "bus_station",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 24805340
+      }
+    },
+    {
+      "id": "osm-way-1060016178",
+      "name": "Theatre",
+      "aliases": [
+        "Театр",
+        "Theatre",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.115014,
+      "longitude": 71.481116,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1060016178
+      }
+    },
+    {
+      "id": "osm-way-1373272211",
+      "name": "Airport",
+      "aliases": [
+        "Әуежай",
+        "Аэропорт",
+        "Airport",
+        "City Transportation Systems"
+      ],
+      "category": "transport",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.027953,
+      "longitude": 71.458858,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "station",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1373272211
+      }
+    },
+    {
+      "id": "osm-node-2389205820",
+      "name": "ППС 1",
+      "aliases": [
+        "ППС 1"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.116359,
+      "longitude": 71.417615,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2389205820
+      }
+    },
+    {
+      "id": "osm-node-2389205829",
+      "name": "Прокуратура района Есиль",
+      "aliases": [
+        "Прокуратура района Есиль"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.119623,
+      "longitude": 71.417942,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 2389205829
+      }
+    },
+    {
+      "id": "osm-node-3404944031",
+      "name": "Migration Police",
+      "aliases": [
+        "Управление миграционной полиции ДВД г.Астана",
+        "Migration Police"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.171202,
+      "longitude": 71.422307,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 3404944031
+      }
+    },
+    {
+      "id": "osm-node-3870427660",
+      "name": "ДВД г. Астаны",
+      "aliases": [
+        "ДВД г. Астаны"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.169734,
+      "longitude": 71.420101,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 3870427660
+      }
+    },
+    {
+      "id": "osm-node-3885537131",
+      "name": "Участковый пункт полиции №2",
+      "aliases": [
+        "Участковый пункт полиции №2"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 50.998364,
+      "longitude": 71.373302,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 3885537131
+      }
+    },
+    {
+      "id": "osm-node-4286104293",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.180936,
+      "longitude": 71.426414,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4286104293
+      }
+    },
+    {
+      "id": "osm-node-4931058996",
+      "name": "ДВД Астаны управление административной полиции",
+      "aliases": [
+        "ДВД Астаны управление административной полиции"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.185328,
+      "longitude": 71.470324,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4931058996
+      }
+    },
+    {
+      "id": "osm-node-4931137675",
+      "name": "Пост Рубеж",
+      "aliases": [
+        "Пост Рубеж"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.225418,
+      "longitude": 71.247084,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4931137675
+      }
+    },
+    {
+      "id": "osm-node-4936483681",
+      "name": "Пост Рубеж",
+      "aliases": [
+        "Пост Рубеж"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.260228,
+      "longitude": 71.596841,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4936483681
+      }
+    },
+    {
+      "id": "osm-node-4936483692",
+      "name": "Пост Рубеж",
+      "aliases": [
+        "Пост Рубеж"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.264077,
+      "longitude": 71.369929,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4936483692
+      }
+    },
+    {
+      "id": "osm-node-4936483693",
+      "name": "Пост Рубеж",
+      "aliases": [
+        "Пост Рубеж"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.097846,
+      "longitude": 71.219985,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4936483693
+      }
+    },
+    {
+      "id": "osm-node-4936483707",
+      "name": "Пост Рубеж",
+      "aliases": [
+        "Пост Рубеж"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.012214,
+      "longitude": 71.381457,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4936483707
+      }
+    },
+    {
+      "id": "osm-node-4936483955",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.103598,
+      "longitude": 71.71441,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4936483955
+      }
+    },
+    {
+      "id": "osm-node-4985151349",
+      "name": "Участковый пункт полиции №5",
+      "aliases": [
+        "Участковый пункт полиции №5"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.152515,
+      "longitude": 71.462532,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 4985151349
+      }
+    },
+    {
+      "id": "osm-node-5206810821",
+      "name": "Участковый пункт полиции №21",
+      "aliases": [
+        "Участковый пункт полиции №21"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.196396,
+      "longitude": 71.396716,
+      "openingHours": "Mo-Su 08:00-22:00",
+      "open24h": false,
+      "phone": "+7 7172 38 99 46",
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 5206810821
+      }
+    },
+    {
+      "id": "osm-node-6790518470",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.163464,
+      "longitude": 71.451422,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 6790518470
+      }
+    },
+    {
+      "id": "osm-node-10583813647",
+      "name": "Департамент полиции г. Астаны, Отдел по расследованию особо-опасных преступлений против личности",
+      "aliases": [
+        "Департамент полиции г. Астаны, Отдел по расследованию особо-опасных преступлений против личности"
+      ],
+      "category": "police",
+      "address": "Бейбітшілік көшесі 19, Astana",
+      "street": "Бейбітшілік көшесі",
+      "houseNumber": "19",
+      "latitude": 51.169804,
+      "longitude": 71.420027,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "node",
+        "id": 10583813647
+      }
+    },
+    {
+      "id": "osm-way-30614879",
+      "name": "Сарыарқа ауданының полиция басқармасы",
+      "aliases": [
+        "Сарыарқа ауданының полиция басқармасы",
+        "Управление полиции района Сарыарка",
+        "Астана қаласының полиция департаментi"
+      ],
+      "category": "police",
+      "address": "Мұхтар Әуезов көшесі 40, Astana",
+      "street": "Мұхтар Әуезов көшесі",
+      "houseNumber": "40",
+      "latitude": 51.181472,
+      "longitude": 71.420712,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 30614879
+      }
+    },
+    {
+      "id": "osm-way-230403288",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Сығанақ көшесі 66, Astana",
+      "street": "Сығанақ көшесі",
+      "houseNumber": "66",
+      "latitude": 51.120921,
+      "longitude": 71.43384,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 230403288
+      }
+    },
+    {
+      "id": "osm-way-236541890",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.037269,
+      "longitude": 71.474642,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 236541890
+      }
+    },
+    {
+      "id": "osm-way-241241580",
+      "name": "Алматы ауданының полиция басқармасы",
+      "aliases": [
+        "Алматы ауданының полиция басқармасы",
+        "Управление полиции района Алматы",
+        "Астана қаласының полиция департаменті"
+      ],
+      "category": "police",
+      "address": "Ілияс Жансүгіров көшесі 2, Astana",
+      "street": "Ілияс Жансүгіров көшесі",
+      "houseNumber": "2",
+      "latitude": 51.158365,
+      "longitude": 71.480111,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 241241580
+      }
+    },
+    {
+      "id": "osm-way-499624760",
+      "name": "Police stantion",
+      "aliases": [
+        "Опорный пункт полиции",
+        "Police stantion"
+      ],
+      "category": "police",
+      "address": "улица Мереке 1А, Astana",
+      "street": "улица Мереке",
+      "houseNumber": "1А",
+      "latitude": 51.125253,
+      "longitude": 71.591135,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 499624760
+      }
+    },
+    {
+      "id": "osm-way-506032634",
+      "name": "Есіл ауданының полиция басқармасы",
+      "aliases": [
+        "Есіл ауданының полиция басқармасы",
+        "Управление полиции района Есиль"
+      ],
+      "category": "police",
+      "address": "Орынбор көшесі 9, Astana",
+      "street": "Орынбор көшесі",
+      "houseNumber": "9",
+      "latitude": 51.109851,
+      "longitude": 71.428355,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 506032634
+      }
+    },
+    {
+      "id": "osm-way-549371781",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Қабанбай Батыр даңғылы 117, Astana",
+      "street": "Қабанбай Батыр даңғылы",
+      "houseNumber": "117",
+      "latitude": 51.032526,
+      "longitude": 71.460638,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 549371781
+      }
+    },
+    {
+      "id": "osm-way-609449301",
+      "name": "№22 учаскелік полиция пункті",
+      "aliases": [
+        "№22 учаскелік полиция пункті",
+        "Участковый пункт полиции №22"
+      ],
+      "category": "police",
+      "address": "Міржақып Дулатұлы көшесі 170, Astana",
+      "street": "Міржақып Дулатұлы көшесі",
+      "houseNumber": "170",
+      "latitude": 51.20091,
+      "longitude": 71.365507,
+      "openingHours": "Mo-Su 08:00-22:00",
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 609449301
+      }
+    },
+    {
+      "id": "osm-way-1086005682",
+      "name": "Участковый пункт полиции №71",
+      "aliases": [
+        "Участковый пункт полиции №71",
+        "№71 учаскелік полиция пункті"
+      ],
+      "category": "police",
+      "address": "улица Баршын 30/2, Astana",
+      "street": "улица Баршын",
+      "houseNumber": "30/2",
+      "latitude": 51.202115,
+      "longitude": 71.328129,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1086005682
+      }
+    },
+    {
+      "id": "osm-way-1103312106",
+      "name": "Пункт Полиции",
+      "aliases": [
+        "Пункт Полиции"
+      ],
+      "category": "police",
+      "address": "улица Достык 3а, Astana",
+      "street": "улица Достык",
+      "houseNumber": "3а",
+      "latitude": 51.275022,
+      "longitude": 71.656802,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1103312106
+      }
+    },
+    {
+      "id": "osm-way-1191771137",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.132401,
+      "longitude": 71.448675,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1191771137
+      }
+    },
+    {
+      "id": "osm-way-1383011543",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.154303,
+      "longitude": 71.458196,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1383011543
+      }
+    },
+    {
+      "id": "osm-way-1579971503",
+      "name": "Пост полиции",
+      "aliases": [
+        "Пост полиции"
+      ],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.131523,
+      "longitude": 71.408821,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1579971503
+      }
+    },
+    {
+      "id": "osm-way-1584853643",
+      "name": "Police station",
+      "aliases": [],
+      "category": "police",
+      "address": "Astana, Kazakhstan",
+      "street": null,
+      "houseNumber": null,
+      "latitude": 51.137594,
+      "longitude": 71.437428,
+      "openingHours": null,
+      "open24h": false,
+      "phone": null,
+      "website": null,
+      "kind": "police",
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1584853643
+      }
+    }
+  ]
+}

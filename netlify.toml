@@ -1,0 +1,13 @@
+# Netlify: deploy the web app from the monorepo root.
+[build]
+  command = "npm run build:web"
+  publish = "apps/web/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page app: serve index.html for every route.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

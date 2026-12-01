@@ -1,0 +1,19 @@
+{
+  "name": "@jaryq/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lumière API: accounts, email verification, trusted contacts and SOS alerts. Node 22+, no third-party dependencies.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --watch-path=src --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "@jaryq/shared": "*"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

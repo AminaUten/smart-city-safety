@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.expo/
+.vercel/
+.netlify/
+web-build/
+ios/
+android/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
+coverage/
+
+# Local zip backups of the project
+backups/
+
+# Local API database (accounts, SOS history)
+apps/api/data/
+*.db
+*.db-wal
+*.db-shm

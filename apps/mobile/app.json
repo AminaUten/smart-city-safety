@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Lumière",
+    "slug": "lumiere-smart-city",
+    "version": "0.1.0",
+    "scheme": "lumiere",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "kz.lumiere.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Lumière uses your location to show nearby safe spots, public transport and safer routes in Astana."
+      }
+    },
+    "android": {
+      "package": "kz.lumiere.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6D28D9"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#6D28D9"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Lumière uses your location to show nearby safe spots, public transport and safer routes in Astana."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

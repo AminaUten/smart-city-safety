@@ -1,0 +1,179 @@
+{
+  "_comment": "Prepared answers for the local demo assistant, in en/ru/kk. Keywords are matched against a transliterated, lowercase message (Kazakh/Russian are transliterated to Latin first, e.g. 'полиция' → 'politsiia'). Higher priority wins. quickReplies are ids from constants/assistant.js. Placeholders: {{origin}}, {{first.name}}, {{first.distance}}, {{list}}, {{radius}}.",
+  "intents": [
+    {
+      "id": "followed",
+      "priority": 100,
+      "keywords": ["follow", "unsafe", "scared", "afraid", "danger", "stalk", "chasing", "presled", "strashno", "trevozhno", "opasno", "boius", "korkam", "korkinishti", "kauipti", "kauip", "sezilip"],
+      "lookup": { "categories": ["police", "open24", "pharmacy", "medical"], "limit": 2 },
+      "text": {
+        "en": "If you feel unsafe, **head to a busy, well-lit place right now** and call **102** (police) or **112** if you are in danger.\n\nThe nearest staffed place to {{origin}} is **{{first.name}}**, about {{first.distance}} away. Stay where there are people and share your location with someone you trust.",
+        "ru": "Если вам тревожно, **сразу идите в людное, освещённое место** и звоните **102** (полиция) или **112**, если вы в опасности.\n\nБлижайшее место с персоналом от {{origin}} — **{{first.name}}**, примерно {{first.distance}}. Оставайтесь там, где есть люди, и поделитесь геопозицией с близким человеком.",
+        "kk": "Егер қауіп сезсеңіз, **дереу адамы көп, жарық жерге барыңыз** және **102** (полиция) немесе қауіп төнсе **112** нөміріне қоңырау шалыңыз.\n\n{{origin}} ең жақын қызметкері бар орын — **{{first.name}}**, шамамен {{first.distance}}. Адамдар бар жерде болыңыз және орныңызды сенімді адаммен бөлісіңіз."
+      },
+      "actions": ["call:102", "call:112", "route-first", "select-first"],
+      "quickReplies": ["emergency", "police"]
+    },
+    {
+      "id": "emergency",
+      "priority": 90,
+      "keywords": ["emergency", "sos", "112", "102", "103", "ambulance", "number", "call", "skora", "nomer", "ekstren", "shugil", "nomir", "zhedel"],
+      "text": {
+        "en": "Emergency numbers in Kazakhstan:\n• **112** — unified emergency line\n• **102** — police\n• **103** — ambulance\n• **101** — fire service\n• **104** — gas emergency\n\nCalls to these numbers are free.",
+        "ru": "Экстренные номера в Казахстане:\n• **112** — единая служба спасения\n• **102** — полиция\n• **103** — скорая помощь\n• **101** — пожарная служба\n• **104** — газовая служба\n\nЗвонки на эти номера бесплатные.",
+        "kk": "Қазақстандағы шұғыл нөмірлер:\n• **112** — бірыңғай құтқару қызметі\n• **102** — полиция\n• **103** — жедел жәрдем\n• **101** — өрт сөндіру қызметі\n• **104** — газ қызметі\n\nБұл нөмірлерге қоңырау тегін."
+      },
+      "actions": ["call:112", "call:102", "call:103"],
+      "quickReplies": ["police", "pharmacy"]
+    },
+    {
+      "id": "police",
+      "priority": 70,
+      "keywords": ["police", "polic", "cop", "politsi", "uchast", "militsi"],
+      "lookup": { "categories": ["police"], "limit": 3 },
+      "text": {
+        "en": "The nearest police point to {{origin}} is **{{first.name}}**, about {{first.distance}} away.\n\nOther options nearby:\n{{list}}",
+        "ru": "Ближайшая полиция от {{origin}} — **{{first.name}}**, примерно {{first.distance}}.\n\nДругие варианты рядом:\n{{list}}",
+        "kk": "{{origin}} ең жақын полиция — **{{first.name}}**, шамамен {{first.distance}}.\n\nЖақын маңдағы басқа нұсқалар:\n{{list}}"
+      },
+      "actions": ["route-first", "select-first", "call:102"],
+      "quickReplies": ["safe-route", "emergency"]
+    },
+    {
+      "id": "pharmacy",
+      "priority": 70,
+      "keywords": ["pharmac", "drug", "medicine", "apteka", "lekarstv", "dari", "darihana"],
+      "lookup": { "categories": ["pharmacy"], "limit": 3 },
+      "text": {
+        "en": "These pharmacies are listed as **open 24/7** in OpenStreetMap. The closest to {{origin}} is **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nOpening hours are community data — call ahead if you can.",
+        "ru": "Эти аптеки отмечены в OpenStreetMap как **круглосуточные**. Ближайшая — **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nЧасы работы — данные сообщества, по возможности уточните по телефону.",
+        "kk": "Бұл дәріханалар OpenStreetMap-та **тәулік бойы ашық** деп белгіленген. Ең жақыны — **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nЖұмыс уақыты — қауымдастық деректері, мүмкін болса алдын ала қоңырау шалыңыз."
+      },
+      "actions": ["route-first", "select-first"],
+      "quickReplies": ["emergency", "transport"]
+    },
+    {
+      "id": "hospital",
+      "priority": 70,
+      "keywords": ["hospital", "doctor", "injur", "hurt", "clinic", "bolnits", "vrach", "aurukhana", "medic", "darger"],
+      "lookup": { "categories": ["medical"], "limit": 3 },
+      "text": {
+        "en": "The nearest hospital to {{origin}} is **{{first.name}}**, about {{first.distance}} away.\n\n{{list}}\n\nFor a medical emergency call **103** — an ambulance is faster than walking.",
+        "ru": "Ближайшая больница от {{origin}} — **{{first.name}}**, примерно {{first.distance}}.\n\n{{list}}\n\nПри неотложной ситуации звоните **103** — скорая быстрее, чем идти пешком.",
+        "kk": "{{origin}} ең жақын аурухана — **{{first.name}}**, шамамен {{first.distance}}.\n\n{{list}}\n\nШұғыл жағдайда **103** нөміріне қоңырау шалыңыз — жедел жәрдем жаяу барғаннан жылдам."
+      },
+      "actions": ["call:103", "route-first", "select-first"],
+      "quickReplies": ["pharmacy", "emergency"]
+    },
+    {
+      "id": "transport",
+      "priority": 65,
+      "keywords": ["station", "train", "bus", "transport", "lrt", "tram", "stop", "vokzal", "avtobus", "ostanov", "aialdama", "bekat", "kolik", "taxi"],
+      "lookup": { "categories": ["lrt", "bus", "transport"], "limit": 3, "includeBusStops": true },
+      "text": {
+        "en": "The nearest public transport to {{origin}} is **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nOpen the **route planner** to compare walking with LRT options. Bus line numbers and schedules for Astana aren't in open data yet, so check them before you travel.",
+        "ru": "Ближайший транспорт от {{origin}} — **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nОткройте **маршрут**, чтобы сравнить пеший путь и LRT. Номеров автобусов и расписаний Астаны пока нет в открытых данных — уточните их перед поездкой.",
+        "kk": "{{origin}} ең жақын көлік — **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nЖаяу жол мен LRT нұсқаларын салыстыру үшін **маршрутты** ашыңыз. Астана автобустарының нөмірлері мен кестелері ашық деректерде әлі жоқ — сапар алдында тексеріңіз."
+      },
+      "actions": ["route-first", "select-first", "open-planner", "filter:transport"],
+      "quickReplies": ["safe-route", "police"]
+    },
+    {
+      "id": "open24",
+      "priority": 60,
+      "keywords": ["open", "24", "all night", "food", "shop", "store", "eat", "kruglosut", "magazin", "ashik", "tungi", "tauligine"],
+      "lookup": { "categories": ["open24"], "limit": 4 },
+      "text": {
+        "en": "Staffed places near {{origin}} that are **open all night** — good spots to wait, warm up or ask for help:\n\n{{list}}",
+        "ru": "Места с персоналом поблизости, которые **открыты всю ночь** — здесь можно подождать, согреться или попросить помощи:\n\n{{list}}",
+        "kk": "Жақын маңдағы **түні бойы ашық**, қызметкерлері бар орындар — күтуге, жылынуға немесе көмек сұрауға болады:\n\n{{list}}"
+      },
+      "actions": ["route-first", "select-first", "filter:safeSpots"],
+      "quickReplies": ["police", "safe-route"]
+    },
+    {
+      "id": "route",
+      "priority": 50,
+      "keywords": ["route", "way", "home", "walk", "path", "get to", "navigate", "safest", "doroga", "put", "domoi", "marshrut", "idti", "zhol", "uige", "baru"],
+      "text": {
+        "en": "Open the **route planner** and pick your destination. Lumière compares walking routes and LRT options and shows how many **safe spots** (24/7 places, police, hospitals) each walking part passes within {{radius}} m, and how much of it follows main streets.\n\nIn the evening, a route along main avenues with more safe spots is often worth a few extra minutes. Lumière can't guarantee a route is safe — it recommends based on available data.",
+        "ru": "Откройте **маршрут** и выберите место назначения. Lumière сравнит пешие маршруты и варианты на LRT и покажет, сколько **безопасных мест** (круглосуточные места, полиция, больницы) в радиусе {{radius}} м на пешем участке и какая часть пути идёт по главным улицам.\n\nВечером маршрут по главным проспектам с безопасными местами часто стоит пары лишних минут. Lumière не гарантирует безопасность маршрута — это рекомендации по доступным данным.",
+        "kk": "**Маршрутты** ашып, баратын жерді таңдаңыз. Lumière жаяу маршруттар мен LRT нұсқаларын салыстырып, жаяу бөлікте {{radius}} м радиуста қанша **қауіпсіз орын** (тәулік бойы ашық орындар, полиция, ауруханалар) бар екенін және жолдың қаншасы негізгі көшелермен өтетінін көрсетеді.\n\nКешке қауіпсіз орындары көп негізгі даңғылдармен жүру бірнеше минутқа тұрарлық. Lumière маршруттың қауіпсіздігіне кепілдік бермейді — бұл қолжетімді деректерге негізделген ұсыныс."
+      },
+      "actions": ["route-selected", "open-planner"],
+      "quickReplies": ["transport", "police"]
+    },
+    {
+      "id": "tips",
+      "priority": 40,
+      "keywords": ["tip", "advice", "safe", "night", "sovet", "bezopas", "noch", "kenes", "tun"],
+      "text": {
+        "en": "A few habits for evening trips in Astana:\n• Prefer **lit main avenues** — Kabanbay Batyr, Turan, Mangilik El — over courtyards and shortcuts.\n• Keep your phone charged and **share your trip** with a friend.\n• Know where the nearest **24/7 place** is; staff can help you.\n• In winter, plan for ice and wind — malls along the way let you warm up.\n• Trust your instincts: if something feels wrong, go somewhere busy.",
+        "ru": "Несколько привычек для вечерних поездок по Астане:\n• Выбирайте **освещённые проспекты** — Кабанбай батыра, Туран, Мангилик Ел — вместо дворов и коротких путей.\n• Держите телефон заряженным и **делитесь поездкой** с близкими.\n• Знайте, где ближайшее **круглосуточное место**: персонал поможет.\n• Зимой учитывайте лёд и ветер — торговые центры по пути помогут согреться.\n• Доверяйте интуиции: если что-то не так, идите туда, где люди.",
+        "kk": "Астанада кешкі сапарларға арналған бірнеше әдет:\n• Аулалар мен қысқа жолдардан гөрі **жарық негізгі даңғылдарды** таңдаңыз — Қабанбай батыр, Тұран, Мәңгілік Ел.\n• Телефонды зарядта ұстаңыз және **сапарыңызбен** жақындарыңызбен бөлісіңіз.\n• Ең жақын **тәулік бойы ашық орынды** біліңіз — қызметкерлер көмектеседі.\n• Қыста мұз бен желді ескеріңіз — жолдағы сауда орталықтары жылынуға көмектеседі.\n• Түйсігіңізге сеніңіз: бірдеңе дұрыс емес болса, адамы көп жерге барыңыз."
+      },
+      "actions": ["filter:safeSpots", "open-planner"],
+      "quickReplies": ["safe-route", "emergency"]
+    },
+    {
+      "id": "greeting",
+      "priority": 20,
+      "keywords": ["hi", "hello", "hey", "salem", "salemetsiz", "privet", "zdravst", "dobr"],
+      "text": {
+        "en": "Hi! I'm your Lumière guide for Astana. I can find the nearest police, hospitals, pharmacies, LRT and bus stops, help you plan a safer route, and share safety tips. What do you need?",
+        "ru": "Здравствуйте! Я гид Lumière по Астане. Могу найти ближайшую полицию, больницы, аптеки, LRT и остановки, помочь спланировать более безопасный маршрут и дать советы. Чем помочь?",
+        "kk": "Сәлеметсіз бе! Мен Астана бойынша Lumière гидімін. Ең жақын полицияны, ауруханаларды, дәріханаларды, LRT мен аялдамаларды тауып, қауіпсізірек маршрут жоспарлауға көмектесемін. Немен көмектесейін?"
+      },
+      "actions": [],
+      "quickReplies": ["safe-route", "police", "transport"]
+    },
+    {
+      "id": "thanks",
+      "priority": 15,
+      "keywords": ["thank", "thx", "spasib", "rakhmet", "rahmet"],
+      "text": {
+        "en": "You're welcome. Have a good trip!",
+        "ru": "Пожалуйста. Хорошей дороги!",
+        "kk": "Оқасы жоқ. Жолыңыз болсын!"
+      },
+      "actions": [],
+      "quickReplies": ["safe-route"]
+    },
+    {
+      "id": "capabilities",
+      "priority": 10,
+      "keywords": ["what can", "help", "who are you", "pomog", "chto ti", "komek"],
+      "text": {
+        "en": "I can:\n• find the **nearest police, hospital, 24/7 pharmacy, LRT station or bus stop**\n• explain how Lumière picks a **safer route**\n• list **emergency numbers**\n• share **evening safety tips**\n\nI'm a demo assistant with prepared answers — a real AI model can be connected later.",
+        "ru": "Я могу:\n• найти **ближайшую полицию, больницу, круглосуточную аптеку, станцию LRT или остановку**\n• объяснить, как Lumière выбирает **более безопасный маршрут**\n• подсказать **экстренные номера**\n• дать **советы для вечерних поездок**\n\nЯ демо-ассистент с готовыми ответами — настоящую AI-модель можно подключить позже.",
+        "kk": "Мен:\n• **ең жақын полицияны, ауруханаларды, тәулік бойы ашық дәріхананы, LRT бекетін немесе аялдаманы** табамын\n• Lumière **қауіпсізірек маршрутты** қалай таңдайтынын түсіндіремін\n• **шұғыл нөмірлерді** айтамын\n• **кешкі сапарларға кеңес** беремін\n\nМен дайын жауаптары бар демо көмекшімін — нақты AI моделін кейін қосуға болады."
+      },
+      "actions": [],
+      "quickReplies": ["police", "pharmacy", "emergency"]
+    }
+  ],
+  "fallback": {
+    "text": {
+      "en": "I'm the demo assistant, so I only understand a few topics so far. Try one of these — or ask about police, hospitals, pharmacies, transport or routes.",
+      "ru": "Я демо-ассистент и пока понимаю только несколько тем. Попробуйте один из вариантов ниже или спросите о полиции, больницах, аптеках, транспорте или маршрутах.",
+      "kk": "Мен демо көмекшімін, әзірге бірнеше тақырыпты ғана түсінемін. Төмендегі нұсқалардың бірін таңдаңыз немесе полиция, аурухана, дәріхана, көлік не маршрут туралы сұраңыз."
+    },
+    "quickReplies": ["safe-route", "police", "transport", "emergency"]
+  },
+  "noResults": {
+    "en": "I couldn't find a matching place in the current data. Try turning on more map filters or searching by name.",
+    "ru": "Подходящих мест в текущих данных не нашлось. Включите больше фильтров карты или поищите по названию.",
+    "kk": "Қазіргі деректерде сәйкес орын табылмады. Карта сүзгілерін көбірек қосып көріңіз немесе атауы бойынша іздеңіз."
+  },
+  "origin": {
+    "demo": { "en": "the demo location", "ru": "демо-точки", "kk": "Демо нүктеден" },
+    "real": { "en": "you", "ru": "вас", "kk": "Сізден" }
+  },
+  "welcome": {
+    "text": {
+      "en": "Hi, I'm **Lumière Guide**. Ask me how to get somewhere safely, or tap a quick action below.",
+      "ru": "Здравствуйте, я **гид Lumière**. Спросите, как безопаснее добраться, или нажмите быстрое действие ниже.",
+      "kk": "Сәлеметсіз бе, мен **Lumière гидімін**. Қалай қауіпсіз жетуге болатынын сұраңыз немесе төмендегі жылдам әрекетті басыңыз."
+    }
+  }
+}

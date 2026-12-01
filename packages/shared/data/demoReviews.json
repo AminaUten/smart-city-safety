@@ -1,0 +1,13 @@
+{
+  "_comment": "Sample reviews shown with a 'Demo review' label. They are illustrative content, not real user reports.",
+  "reviews": [
+    { "id": "demo-review-1", "placeId": "landmark-khan-shatyr", "authorName": "Aruzhan (demo)", "rating": 5, "text": "Busy until late, security at every entrance and warm inside — a good place to wait for a taxi in winter.", "tags": ["well-lit", "busy", "staff"], "createdAt": "2026-11-12T19:40:00.000Z" },
+    { "id": "demo-review-2", "placeId": "landmark-khan-shatyr", "authorName": "Daniyar (demo)", "rating": 4, "text": "The square outside is well lit. The parking side gets quiet after 23:00.", "tags": ["well-lit", "cameras"], "createdAt": "2026-10-28T21:15:00.000Z" },
+    { "id": "demo-review-3", "placeId": "landmark-baiterek", "authorName": "Madina (demo)", "rating": 5, "text": "Nurzhol boulevard is bright and full of people in the evening. Police patrols are common.", "tags": ["well-lit", "busy", "staff"], "createdAt": "2026-11-02T20:05:00.000Z" },
+    { "id": "demo-review-4", "placeId": "landmark-nurly-zhol", "authorName": "Yerlan (demo)", "rating": 4, "text": "Station is open at night with guards inside. The walk to the bus stops is a bit dark.", "tags": ["staff", "cameras", "dark"], "createdAt": "2026-11-20T23:30:00.000Z" },
+    { "id": "demo-review-5", "placeId": "landmark-lovers-park", "authorName": "Aigerim (demo)", "rating": 3, "text": "Lovely in the evening, but the far paths along the river have few lights.", "tags": ["dark", "isolated"], "createdAt": "2026-09-30T21:50:00.000Z" },
+    { "id": "demo-review-6", "placeId": "landmark-mega-silk-way", "authorName": "Timur (demo)", "rating": 4, "text": "Lots of people until closing. After that the area around Expo is wide and empty — book a taxi.", "tags": ["busy", "staff", "isolated"], "createdAt": "2026-11-08T22:10:00.000Z" },
+    { "id": "demo-review-7", "placeId": "landmark-presidential-park", "authorName": "Saule (demo)", "rating": 3, "text": "Main alleys are lit; side paths are not. Fine with friends, less so alone.", "tags": ["well-lit", "isolated"], "createdAt": "2026-10-15T20:30:00.000Z" },
+    { "id": "demo-review-8", "placeId": "landmark-astana-opera", "authorName": "Nurlan (demo)", "rating": 5, "text": "After performances the whole street is busy and there are always taxis waiting.", "tags": ["busy", "well-lit"], "createdAt": "2026-11-18T22:45:00.000Z" }
+  ]
+}

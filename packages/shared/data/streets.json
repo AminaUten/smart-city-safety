@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-30T15:57:26.259Z",
+    "attribution": "Data © OpenStreetMap contributors, ODbL 1.0",
+    "bbox": {
+      "south": 50.98,
+      "west": 71.2,
+      "north": 51.32,
+      "east": 71.75
+    }
+  },
+  "streets": [
+    {
+      "id": "street-kabanbay-batyr-avenue",
+      "name": "Kabanbay Batyr Avenue",
+      "aliases": [
+        "Kabanbay Batyr Avenue",
+        "проспект Кабанбай батыра",
+        "Қабанбай Батыр даңғылы",
+        "проспект Кабанбай Батыра"
+      ],
+      "category": "street",
+      "address": "Kabanbay Batyr Avenue, Astana",
+      "street": "Kabanbay Batyr Avenue",
+      "latitude": 51.051935,
+      "longitude": 71.42582,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1490038342
+      }
+    },
+    {
+      "id": "street-turan-avenue",
+      "name": "Turan Avenue",
+      "aliases": [
+        "Turan Avenue",
+        "проспект Туран",
+        "Тұран даңғылы"
+      ],
+      "category": "street",
+      "address": "Turan Avenue, Astana",
+      "street": "Turan Avenue",
+      "latitude": 51.103012,
+      "longitude": 71.395915,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 445671108
+      }
+    },
+    {
+      "id": "street-mangilik-el-avenue",
+      "name": "Mangilik El Avenue",
+      "aliases": [
+        "Mangilik El Avenue",
+        "проспект Мангилик Ел",
+        "Мәңгілік Ел даңғылы"
+      ],
+      "category": "street",
+      "address": "Mangilik El Avenue, Astana",
+      "street": "Mangilik El Avenue",
+      "latitude": 51.073316,
+      "longitude": 71.41903,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 501197215
+      }
+    },
+    {
+      "id": "street-respublika-avenue",
+      "name": "Respublika Avenue",
+      "aliases": [
+        "Respublika Avenue",
+        "проспект Республики",
+        "Республика даңғылы"
+      ],
+      "category": "street",
+      "address": "Respublika Avenue, Astana",
+      "street": "Respublika Avenue",
+      "latitude": 51.172924,
+      "longitude": 71.425362,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 348608534
+      }
+    },
+    {
+      "id": "street-kenesary-street",
+      "name": "Kenesary Street",
+      "aliases": [
+        "Kenesary Street",
+        "улица Кенесары",
+        "Кенесары көшесі"
+      ],
+      "category": "street",
+      "address": "Kenesary Street, Astana",
+      "street": "Kenesary Street",
+      "latitude": 51.160452,
+      "longitude": 71.396869,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 28522726
+      }
+    },
+    {
+      "id": "street-dostyk-street",
+      "name": "Dostyk Street",
+      "aliases": [
+        "Dostyk Street",
+        "улица Достык",
+        "Достық көшесі"
+      ],
+      "category": "street",
+      "address": "Dostyk Street, Astana",
+      "street": "Dostyk Street",
+      "latitude": 51.125894,
+      "longitude": 71.42979,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 730188747
+      }
+    },
+    {
+      "id": "street-kunayev-street",
+      "name": "Qonaev street",
+      "aliases": [
+        "Kunayev Street",
+        "улица Кунаева",
+        "Қонаев көшесі",
+        "Qonaev street"
+      ],
+      "category": "street",
+      "address": "Qonaev street, Astana",
+      "street": "Qonaev street",
+      "latitude": 51.130761,
+      "longitude": 71.430297,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1525700782
+      }
+    },
+    {
+      "id": "street-abay-avenue",
+      "name": "Abay Avenue",
+      "aliases": [
+        "Abay Avenue",
+        "проспект Абая",
+        "Абай даңғылы"
+      ],
+      "category": "street",
+      "address": "Abay Avenue, Astana",
+      "street": "Abay Avenue",
+      "latitude": 51.169061,
+      "longitude": 71.453771,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1557579680
+      }
+    },
+    {
+      "id": "street-saryarka-avenue",
+      "name": "Saryarka Avenue",
+      "aliases": [
+        "Saryarka Avenue",
+        "проспект Сарыарка",
+        "Сарыарқа даңғылы"
+      ],
+      "category": "street",
+      "address": "Saryarka Avenue, Astana",
+      "street": "Saryarka Avenue",
+      "latitude": 51.172819,
+      "longitude": 71.407068,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1488635806
+      }
+    },
+    {
+      "id": "street-bogenbay-batyr-avenue",
+      "name": "Bogenbay Batyr Avenue",
+      "aliases": [
+        "Bogenbay Batyr Avenue",
+        "проспект Богенбай батыра",
+        "Бөгенбай Батыр даңғылы",
+        "проспект Богенбай Батыра"
+      ],
+      "category": "street",
+      "address": "Bogenbay Batyr Avenue, Astana",
+      "street": "Bogenbay Batyr Avenue",
+      "latitude": 51.175851,
+      "longitude": 71.397819,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 501124028
+      }
+    },
+    {
+      "id": "street-beibitshilik-street",
+      "name": "Beibitshilik Street",
+      "aliases": [
+        "Beibitshilik Street",
+        "улица Бейбитшилик",
+        "Бейбітшілік көшесі"
+      ],
+      "category": "street",
+      "address": "Beibitshilik Street, Astana",
+      "street": "Beibitshilik Street",
+      "latitude": 51.170706,
+      "longitude": 71.420157,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 262352152
+      }
+    },
+    {
+      "id": "street-syganak-street",
+      "name": "Syganak Street",
+      "aliases": [
+        "Syganak Street",
+        "улица Сыганак",
+        "Сығанақ көшесі"
+      ],
+      "category": "street",
+      "address": "Syganak Street, Astana",
+      "street": "Syganak Street",
+      "latitude": 51.126305,
+      "longitude": 71.408635,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1175582462
+      }
+    },
+    {
+      "id": "street-akmeshit-street",
+      "name": "Aqmeshit street",
+      "aliases": [
+        "Akmeshit Street",
+        "улица Акмешит",
+        "Ақмешіт көшесі",
+        "Aqmeshit street"
+      ],
+      "category": "street",
+      "address": "Aqmeshit street, Astana",
+      "street": "Aqmeshit street",
+      "latitude": 51.126573,
+      "longitude": 71.427848,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1525461690
+      }
+    },
+    {
+      "id": "street-orynbor-street",
+      "name": "Orynbor Street",
+      "aliases": [
+        "Orynbor Street",
+        "улица Орынбор",
+        "Орынбор көшесі"
+      ],
+      "category": "street",
+      "address": "Orynbor Street, Astana",
+      "street": "Orynbor Street",
+      "latitude": 51.1105,
+      "longitude": 71.418822,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1467734787
+      }
+    },
+    {
+      "id": "street-tauelsizdik-avenue",
+      "name": "Tauelsizdik Avenue",
+      "aliases": [
+        "Tauelsizdik Avenue",
+        "проспект Тауелсиздик",
+        "Тәуелсіздік даңғылы"
+      ],
+      "category": "street",
+      "address": "Tauelsizdik Avenue, Astana",
+      "street": "Tauelsizdik Avenue",
+      "latitude": 51.143888,
+      "longitude": 71.461733,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 374718621
+      }
+    },
+    {
+      "id": "street-kordai-street",
+      "name": "Kordai Street",
+      "aliases": [
+        "Kordai Street",
+        "улица Кордай",
+        "Қордай көшесі"
+      ],
+      "category": "street",
+      "address": "Kordai Street, Astana",
+      "street": "Kordai Street",
+      "latitude": 51.140209,
+      "longitude": 71.499235,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 241597797
+      }
+    },
+    {
+      "id": "street-sauran-street",
+      "name": "Sauran street",
+      "aliases": [
+        "Sauran Street",
+        "улица Сауран",
+        "Сауран көшесі",
+        "Sauran street"
+      ],
+      "category": "street",
+      "address": "Sauran street, Astana",
+      "street": "Sauran street",
+      "latitude": 51.114385,
+      "longitude": 71.41742,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1510550572
+      }
+    },
+    {
+      "id": "street-pushkin-street",
+      "name": "Pushkin street",
+      "aliases": [
+        "Pushkin Street",
+        "улица Пушкина",
+        "Пушкин көшесі",
+        "Pushkin street"
+      ],
+      "category": "street",
+      "address": "Pushkin street, Astana",
+      "street": "Pushkin street",
+      "latitude": 51.169306,
+      "longitude": 71.479189,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 165835034
+      }
+    },
+    {
+      "id": "street-seifullin-street",
+      "name": "Seifullin Street",
+      "aliases": [
+        "Seifullin Street",
+        "улица Сейфуллина",
+        "Сәкен Сейфуллин көшесі",
+        "улица Сакена Сейфуллина"
+      ],
+      "category": "street",
+      "address": "Seifullin Street, Astana",
+      "street": "Seifullin Street",
+      "latitude": 51.172182,
+      "longitude": 71.453452,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 1512495517
+      }
+    },
+    {
+      "id": "street-imanov-street",
+      "name": "Imanov Street",
+      "aliases": [
+        "Imanov Street",
+        "улица Иманова",
+        "Амангелді Иманов көшесі",
+        "улица Амангельды Иманова"
+      ],
+      "category": "street",
+      "address": "Imanov Street, Astana",
+      "street": "Imanov Street",
+      "latitude": 51.159824,
+      "longitude": 71.462246,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 30658826
+      }
+    },
+    {
+      "id": "street-zheltoksan-street",
+      "name": "Zheltoksan Street",
+      "aliases": [
+        "Zheltoksan Street",
+        "улица Желтоксан",
+        "Желтоқсан көшесі"
+      ],
+      "category": "street",
+      "address": "Zheltoksan Street, Astana",
+      "street": "Zheltoksan Street",
+      "latitude": 51.170874,
+      "longitude": 71.415058,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 180687144
+      }
+    },
+    {
+      "id": "street-kosshygululy-street",
+      "name": "Shaimerden Kosshygululy street",
+      "aliases": [
+        "Kosshygululy Street",
+        "улица Шаймердена Косшыгулулы",
+        "Шаймерден Қосшығұлұлы көшесі",
+        "Shaimerden Kosshygululy street"
+      ],
+      "category": "street",
+      "address": "Shaimerden Kosshygululy street, Astana",
+      "street": "Shaimerden Kosshygululy street",
+      "latitude": 51.171754,
+      "longitude": 71.374064,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 735053205
+      }
+    },
+    {
+      "id": "street-uly-dala-avenue",
+      "name": "Uly Dala Avenue",
+      "aliases": [
+        "Uly Dala Avenue",
+        "проспект Улы Дала",
+        "Ұлы Дала даңғылы"
+      ],
+      "category": "street",
+      "address": "Uly Dala Avenue, Astana",
+      "street": "Uly Dala Avenue",
+      "latitude": 51.087977,
+      "longitude": 71.472261,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 903347162
+      }
+    },
+    {
+      "id": "street-hussein-bin-talal-street",
+      "name": "Hussein bin Talal Street",
+      "aliases": [
+        "Hussein bin Talal Street",
+        "улица Хусейн бен Талал",
+        "Хусейн бен Талал көшесі"
+      ],
+      "category": "street",
+      "address": "Hussein bin Talal Street, Astana",
+      "street": "Hussein bin Talal Street",
+      "latitude": 51.083273,
+      "longitude": 71.393839,
+      "source": "osm",
+      "osm": {
+        "type": "way",
+        "id": 324471932
+      }
+    }
+  ]
+}

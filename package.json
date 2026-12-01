@@ -1,0 +1,31 @@
+{
+  "name": "lumiere-smart-city-safety",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lumière — safety-oriented smart urban navigation for Astana, Kazakhstan (web + mobile + API monorepo).",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm run dev --workspace @jaryq/web",
+    "dev:api": "npm run dev --workspace @jaryq/api",
+    "build": "npm run build --workspace @jaryq/web",
+    "build:web": "npm run build --workspace @jaryq/web",
+    "preview:web": "npm run preview --workspace @jaryq/web",
+    "start": "NODE_ENV=production npm start --workspace @jaryq/api",
+    "dev:mobile": "npm run start --workspace @jaryq/mobile",
+    "mobile:ios": "npm run ios --workspace @jaryq/mobile",
+    "mobile:android": "npm run android --workspace @jaryq/mobile",
+    "mobile:check": "npm run check --workspace @jaryq/mobile",
+    "test": "npm run test --workspace @jaryq/shared && npm run test --workspace @jaryq/api",
+    "test:shared": "npm run test --workspace @jaryq/shared",
+    "test:api": "npm run test --workspace @jaryq/api",
+    "data:fetch": "node packages/shared/scripts/fetch-osm-places.mjs",
+    "data:transit": "node packages/shared/scripts/fetch-osm-transit.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

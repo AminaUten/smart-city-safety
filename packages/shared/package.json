@@ -1,0 +1,21 @@
+{
+  "name": "@jaryq/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared business logic, services, data and hooks for the Jaryq web and mobile apps.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./*": "./*"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2", "vite": "^8.4.0"
+  }
+}
