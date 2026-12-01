@@ -12,7 +12,11 @@ import './styles/account.css';
 
 // Start shared services with web storage + Vite env vars (VITE_*), then render.
 // Accounts and SOS use the Lumière API: same origin (/api) unless VITE_API_BASE_URL points elsewhere.
-const overrides = import.meta.env.VITE_API_BASE_URL ? {} : { apiBaseUrl: '/api' };
+// The public demo build (`--mode demo`) never has a server, so it always uses the browser backend.
+const overrides = {
+  ...(import.meta.env.VITE_API_BASE_URL ? {} : { apiBaseUrl: '/api' }),
+  ...(import.meta.env.MODE === 'demo' ? { backend: 'browser' } : {}),
+};
 initializeApp({ env: import.meta.env, storage: createStorage(), platform: 'web', overrides }).then(() => {
   initLocation();
 });
