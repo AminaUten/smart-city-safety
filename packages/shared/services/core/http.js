@@ -37,6 +37,10 @@ export async function fetchJson(url, { method = 'GET', headers = {}, body, signa
       signal: controller.signal,
     });
     const text = await res.text();
+    if (looksLikeHtml(res, text)) {
+      // A static host (Netlify, GitHub Pages…) answered with its web page: there is no Lumière API here.
+      throw new ServiceError('The Lumière server is not available at this address.', { status: res.status, code: 'not-api' });
+    }
     const data = text ? safeParse(text) : null;
     if (!res.ok) {
       const retryAfter = data?.retryAfter ?? (Number(res.headers.get('Retry-After')) || undefined);
@@ -54,6 +58,11 @@ export async function fetchJson(url, { method = 'GET', headers = {}, body, signa
     clearTimeout(timer);
     signal?.removeEventListener?.('abort', onAbort);
   }
+}
+
+function looksLikeHtml(res, text) {
+  const type = res.headers?.get?.('Content-Type') || '';
+  return type.includes('text/html') || /^\s*<(!doctype|html)/i.test(text || '');
 }
 
 function safeParse(text) {
@@ -89,6 +98,12 @@ export async function apiRequest(path, opts = {}) {
       headers: { ...(token ? { Authorization: `Bearer ${token}` } : {}), ...(opts.headers || {}) },
     });
   } catch (e) {
+    if (e instanceof ServiceError && e.code === 'not-api') {
+      // Deployed as plain static files without the API: switch to the built-in browser backend
+      // (the same one the demo build uses) so sign-up, sign-in, contacts and SOS still work.
+      getConfig().backend = 'browser';
+      return apiRequest(path, opts);
+    }
     if (token && e instanceof ServiceError && e.status === 401) notifyUnauthorized();
     throw e;
   }
