@@ -6,6 +6,7 @@ import {
 import { Icon } from '../ui/Icon.jsx';
 import { Badge, Button, IconButton } from '../ui/primitives.jsx';
 import { SosHeaderButton } from '../sos/Sos.jsx';
+import { exitGuest } from '../../services/guest.js';
 
 /**
  * Top-right corner on desktop: only the SOS action. Profile and theme live in the navigation
@@ -26,6 +27,21 @@ function SourceRow({ label, value, live }) {
       <span>{label}</span>
       <span className="source-row__value">{value}</span>
       <Badge tone={live ? 'info' : 'demo'}>{live ? t('common.live') : t('common.demo')}</Badge>
+    </div>
+  );
+}
+
+/** Guest demo (/guest): what is simulated, and the way to a real account. */
+export function GuestNotice() {
+  const t = useT();
+  return (
+    <div className="guest-notice">
+      <p className="guest-notice__title"><Icon name="info" size={16} /> {t('guest.title')}</p>
+      <p>{t('guest.text')}</p>
+      <div className="guest-notice__actions">
+        <Button variant="primary" size="sm" onClick={() => exitGuest('register')}>{t('auth.createAccount')}</Button>
+        <Button variant="secondary" size="sm" onClick={() => exitGuest('login')}>{t('auth.logIn')}</Button>
+      </div>
     </div>
   );
 }
@@ -53,6 +69,7 @@ export function DataSourcesDialog({ onClose }) {
           <h2>{config.isDemo ? t('data.titleDemo') : t('data.title')}</h2>
           <IconButton icon="close" label={t('common.close')} size="sm" variant="ghost" onClick={onClose} />
         </header>
+        {config.guest && <GuestNotice />}
         <p className="dialog__lead">{t('data.lead', { name: config.branding.name })}</p>
         <div className="source-list">
           <SourceRow label={t('data.places')} value={t('data.placesValue', { date: new Date(datasetMeta.generatedAt).toLocaleDateString(getLocale()) })} live={false} />
@@ -75,12 +92,12 @@ export function DataSourcesDialog({ onClose }) {
 export function DemoBadge() {
   const t = useT();
   const [open, setOpen] = useState(false);
-  const { isDemo } = getConfig();
+  const { isDemo, guest } = getConfig();
   return (
     <>
       <button type="button" className="demo-badge" onClick={() => setOpen(true)}>
         <span className="demo-badge__dot" />
-        {isDemo ? t('data.badge') : t('data.badgeLive')}
+        {guest ? t('guest.badge') : isDemo ? t('data.badge') : t('data.badgeLive')}
         <Icon name="info" size={14} />
       </button>
       {open && <DataSourcesDialog onClose={() => setOpen(false)} />}

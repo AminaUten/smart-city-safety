@@ -63,6 +63,16 @@
 }
 .demo-badge__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--color-warning); }
 
+/* Guest demo notice (data-sources dialog and profile) */
+.guest-notice {
+  display: grid; gap: var(--space-sm); padding: var(--space-md); margin-bottom: var(--space-md);
+  border-radius: var(--radius-md); background: var(--color-warning-soft); color: var(--color-text); font-size: var(--font-size-sm);
+}
+.guest-notice p { margin: 0; }
+.guest-notice__title { display: flex; align-items: center; gap: 6px; font-weight: var(--font-weight-bold); }
+.guest-notice__title > svg { color: var(--color-warning); flex-shrink: 0; }
+.guest-notice__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+
 /* ── Flame button ─────────────────────────────────── */
 .flame-btn {
   position: absolute; right: 22px; bottom: 30px; z-index: 900;

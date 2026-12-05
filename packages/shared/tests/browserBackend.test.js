@@ -5,7 +5,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import {
   createAppConfig, configureServices, createMemoryAdapter, getDb, authStore, contactsStore,
-  registerAccount, confirmEmailCode, signInWithPassword, signOut, requestPasswordReset, completePasswordReset,
+  registerAccount, signInWithPassword, signOut, requestPasswordReset, completePasswordReset,
   addTrustedContact, editTrustedContact, removeTrustedContact, updateProfile, changePassword, sosService, describeAuth,
 } from '../index.js';
 
@@ -22,8 +22,8 @@ async function freshApp() {
 }
 
 async function signUp(form = FORM) {
-  const pending = await registerAccount(form);
-  return confirmEmailCode(pending.devCode);
+  const { user } = await registerAccount(form);
+  return user;
 }
 
 const expectCode = async (promise, code) => {
@@ -37,13 +37,21 @@ describe('browser demo backend: accounts', () => {
     expect(describeAuth()).toMatchObject({ provider: 'browser', isDemo: true });
   });
 
-  it('registers, shows the code on screen, verifies and signs in', async () => {
-    const pending = await registerAccount(FORM);
-    expect(pending.devCode).toMatch(/^\d{6}$/);
-    expect(pending.emailSent).toBe(false);
-    const user = await confirmEmailCode(pending.devCode);
-    expect(user).toMatchObject({ firstName: 'Aigerim', lastName: 'Sarsen', email: FORM.email, phone: FORM.phone, emailVerified: true });
-    expect(authStore.getState()).toMatchObject({ status: 'signedIn', justRegistered: true });
+  it('registers and signs in at once, with no email-code step', async () => {
+    const res = await registerAccount(FORM);
+    expect(res.pending).toBeUndefined();
+    expect(res.user).toMatchObject({ firstName: 'Aigerim', lastName: 'Sarsen', email: FORM.email, phone: FORM.phone, emailVerified: true });
+    expect(authStore.getState()).toMatchObject({ status: 'signedIn', justRegistered: true, pending: null });
+  });
+
+  it('signs in an account left unconfirmed by an older demo version', async () => {
+    await signUp();
+    const store = await getDb().getValue('browserBackend');
+    store.users[0].verifiedAt = null;
+    await getDb().setValue('browserBackend', store);
+    await signOut();
+    const user = await signInWithPassword(FORM.email, FORM.password);
+    expect(user).toMatchObject({ email: FORM.email, emailVerified: true });
   });
 
   it('never stores the password or the session token in plain text', async () => {
@@ -66,12 +74,14 @@ describe('browser demo backend: accounts', () => {
     await expectCode(registerAccount({ ...FORM, email: 'other@example.kz' }), 'phone-taken');
   });
 
-  it('rejects a wrong code and burns it after 5 attempts', async () => {
-    const pending = await registerAccount(FORM);
+  it('rejects a wrong reset code and burns it after 5 attempts', async () => {
+    await signUp();
+    await signOut();
+    const pending = await requestPasswordReset(FORM.email);
     const wrong = pending.devCode === '000000' ? '111111' : '000000';
-    for (let i = 0; i < 4; i++) await expectCode(confirmEmailCode(wrong), 'invalid-code');
-    await expectCode(confirmEmailCode(wrong), 'code-expired');
-    await expectCode(confirmEmailCode(pending.devCode), 'code-expired');
+    for (let i = 0; i < 4; i++) await expectCode(completePasswordReset(wrong, 'newSecret99'), 'invalid-code');
+    await expectCode(completePasswordReset(wrong, 'newSecret99'), 'code-expired');
+    await expectCode(completePasswordReset(pending.devCode, 'newSecret99'), 'code-expired');
   });
 
   it('logs in, rejects a wrong password, logs out and back in', async () => {

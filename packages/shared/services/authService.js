@@ -69,7 +69,9 @@ export async function register(form) {
     password: form.password, confirmPassword: form.confirmPassword, language: getLanguage(),
   };
   const res = await apiRequest('/auth/register', { method: 'POST', body, auth: false });
-  return savePending('verify', res.verification);
+  // Email confirmation switched off (demo, or REQUIRE_EMAIL_VERIFICATION=false): the account is ready at once.
+  if (res?.token) return { session: await saveSession(res) };
+  return { pending: await savePending('verify', res.verification) };
 }
 
 export async function verifyEmail(email, code) {

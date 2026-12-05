@@ -5,7 +5,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   createAppConfig, configureServices, createMemoryAdapter, getConfig, authStore,
-  registerAccount, confirmEmailCode, signOut, signInWithPassword, describeAuth,
+  registerAccount, signOut, signInWithPassword, describeAuth,
 } from '../index.js';
 
 const FORM = {
@@ -25,10 +25,9 @@ describe('static host without the Lumière API', () => {
     authStore.setState({ status: 'signedOut', user: null, pending: null, justRegistered: false });
     expect(getConfig().backend).toBe('server');
 
-    const pending = await registerAccount(FORM);
+    const { user } = await registerAccount(FORM);
     expect(getConfig().backend).toBe('browser');
     expect(describeAuth().isDemo).toBe(true);
-    const user = await confirmEmailCode(pending.devCode);
     expect(user.email).toBe(FORM.email);
 
     await signOut();

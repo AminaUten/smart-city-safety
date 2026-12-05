@@ -4,7 +4,7 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { appStore } from '../stores/appStore.js';
-import { authStore, contactsStore } from '../stores/authStore.js';
+import { authStore, contactsStore, loadContacts } from '../stores/authStore.js';
 import { sendSos, getSosEvent, isFinalSosStatus } from '../services/sosService.js';
 import { MIN_TRUSTED_CONTACTS, SOS_COUNTDOWN_SECONDS } from '../constants/sos.js';
 import { favoritesStore, notesStore } from '../stores/userDataStore.js';
@@ -211,9 +211,23 @@ export function useSosController({ getLocation, onPhase } = {}) {
     return locRef.current;
   }, [getLocation]);
 
-  const start = useCallback(() => {
+  const checkingRef = useRef(false);
+  const start = useCallback(async () => {
     if (phaseRef.current !== 'idle' && phaseRef.current !== 'cancelled') return;
-    if (contacts.length < MIN_TRUSTED_CONTACTS) {
+    if (checkingRef.current) return;
+    let count = contacts.length;
+    if (count < MIN_TRUSTED_CONTACTS && contactsStore.getState().status !== 'ready') {
+      // Right after the app opens the contacts may still be loading: wait for them instead of saying there are none.
+      checkingRef.current = true;
+      try {
+        count = (await loadContacts()).length;
+      } catch {
+        count = contactsStore.getState().items.length;
+      } finally {
+        checkingRef.current = false;
+      }
+    }
+    if (count < MIN_TRUSTED_CONTACTS) {
       set({ phase: 'blocked', error: null, event: null });
       return;
     }

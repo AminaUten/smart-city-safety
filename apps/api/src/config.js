@@ -49,6 +49,11 @@ export function createServerConfig(env = process.env) {
     sessionDays: int(env.SESSION_DAYS, 30),
     codeTtlMinutes: int(env.CODE_TTL_MINUTES, 10),
     resendCooldownSeconds: int(env.RESEND_COOLDOWN_SECONDS, 60),
+    /**
+     * Confirm new accounts with an emailed code. Set REQUIRE_EMAIL_VERIFICATION=false for a demo server:
+     * sign-up then signs the user in at once (passwords are still hashed, sessions still checked).
+     */
+    requireEmailVerification: bool(env.REQUIRE_EMAIL_VERIFICATION, true),
 
     email: resendKey
       ? { provider: 'resend', apiKey: resendKey, from: str(env.EMAIL_FROM, 'Lumière <onboarding@resend.dev>') }
@@ -60,7 +65,7 @@ export function createServerConfig(env = process.env) {
   };
 
   /**
-   * Without an email provider, verification codes are printed to the server log. In development the API
+   * Without an email provider, codes are printed to the server log. In development the API
    * also returns them to the client so the flow can be tested — the UI labels them "Development mode".
    * This is never allowed in production.
    */
@@ -71,7 +76,9 @@ export function createServerConfig(env = process.env) {
 export function assertProductionReady(config) {
   if (!config.isProduction) return;
   const problems = [];
-  if (config.email.provider !== 'resend') problems.push('RESEND_API_KEY is required in production (email verification and password recovery).');
+  if (config.email.provider !== 'resend' && config.requireEmailVerification) {
+    problems.push('RESEND_API_KEY is required in production for email verification (or set REQUIRE_EMAIL_VERIFICATION=false for a demo server).');
+  }
   if (config.exposeDevCodes) problems.push('EXPOSE_DEV_CODES must be off in production.');
   if (problems.length) {
     throw new Error(`Refusing to start in production:\n - ${problems.join('\n - ')}`);

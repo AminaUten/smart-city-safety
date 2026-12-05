@@ -40,7 +40,7 @@ and change what you need. Every variable is optional.
 | --- | --- |
 | `npm run dev` / `npm run dev:web` | Web dev server with hot reload |
 | `npm run build:web` | Production web build (`apps/web/dist`) |
-| `npm run build:demo` | Public demo build with no server (browser backend) — see docs/DEPLOYMENT.md → GitHub Pages |
+| `npm run build:demo` | Public demo build with no server (browser backend) — deployed on Vercel, see docs/DEPLOYMENT.md |
 | `npm run dev:api` / `npm start` | Lumière API (accounts, trusted contacts, SOS) in development / production |
 | `npm run preview:web` | Serve the production build locally |
 | `npm run dev:mobile` | Start Expo (press `i` for iOS simulator, `a` for Android emulator) |
@@ -87,7 +87,6 @@ smart-city-safety/
 ├── apps/
 │   ├── web/                     React + Vite web app
 │   │   ├── index.html
-│   │   ├── vercel.json          SPA rewrites for Vercel
 │   │   └── src/
 │   │       ├── main.jsx         starts shared services, renders <App/>
 │   │       ├── App.jsx          routes
@@ -139,7 +138,8 @@ smart-city-safety/
 │   ├── BACKEND_INTEGRATION.md   endpoints and data shapes for a future backend
 │   └── DEPLOYMENT.md            Vercel, Netlify, Expo / EAS builds
 ├── assets/                      brand files (logo)
-├── netlify.toml                 Netlify config (deploys apps/web)
+├── vercel.json                  Vercel config (primary host: build, SPA rewrites, headers)
+├── netlify.toml                 Netlify config (alternative host)
 ├── .env.example
 └── package.json                 npm workspaces
 ```
@@ -168,7 +168,7 @@ smart-city-safety/
   locations, categories, layers, AI quick actions and layout.
 - **[docs/BACKEND_INTEGRATION.md](docs/BACKEND_INTEGRATION.md)**: switch from demo to production, with the API
   contract for each service.
-- **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)**: get a public URL on Vercel or Netlify, and build iOS/Android apps with EAS.
+- **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)**: public URLs on Vercel (full demo at `/`, guest demo at `/guest`), the API host, and iOS/Android builds with EAS.
 
 ---
 

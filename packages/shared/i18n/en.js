@@ -251,6 +251,13 @@ export default {
     emptyNotesText: 'Add private notes on any place — “side entrance lit until midnight”, “guard at the door”.',
     openPlace: 'Open place →', removed: 'Removed from Favorites',
   },
+  guest: {
+    badge: 'Guest demo',
+    title: 'Guest demo — no account needed',
+    text: 'You are exploring with a sample account and two fictional trusted contacts. Changes stay in this tab only and are deleted when you close it. No email or SMS is ever sent.',
+    sosNote: 'Guest demo: the contacts are fictional, so no SMS is sent and no message app is opened. In your own account SOS goes to your real trusted contacts.',
+    firstName: 'Guest', contact1: 'Aigerim Demo', relation1: 'Sister', contact2: 'Daniyar Demo', relation2: 'Friend',
+  },
   data: {
     auth: 'Accounts & SOS', authValue: 'Lumière server · email codes: {email}', emailResend: 'sent by email', emailConsole: 'development mode, not emailed',
     sms: 'SOS text messages', smsTwilio: 'Twilio SMS', smsNone: 'Not configured — SOS offers a send-from-your-phone fallback', serverOffline: 'Server unreachable',
@@ -343,6 +350,7 @@ export default {
     'resend-cooldown': 'Please wait a moment before requesting another code.',
     'rate-limited': 'Too many attempts. Please wait a few minutes and try again.',
     'email-failed': 'We could not send the email. Please try again later.',
+    'email-unavailable': 'Password recovery by email is not available on this server.',
     unauthorized: 'Your session has ended. Please log in again.',
     'invalid-contact-name': "Enter the contact's name.",
     'own-phone': 'Use someone else’s number, not your own.',

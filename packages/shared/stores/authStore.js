@@ -62,10 +62,15 @@ async function onSignedIn(session, { isNew = false } = {}) {
 
 /* ── sign-up, sign-in, recovery ───────────────────────────────────────── */
 
+/**
+ * Create an account. Returns `{ user }` when the account is ready at once (no email confirmation),
+ * or `{ pending }` when a code was emailed and the verify screen comes next.
+ */
 export async function registerAccount(form) {
-  const pending = await auth.register(form);
+  const { session, pending } = await auth.register(form);
+  if (session) return { user: await onSignedIn(session, { isNew: true }) };
   authStore.setState({ pending });
-  return pending;
+  return { pending };
 }
 
 export async function signInWithPassword(email, password) {

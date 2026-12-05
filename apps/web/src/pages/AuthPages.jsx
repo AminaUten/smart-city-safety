@@ -157,6 +157,7 @@ const EMPTY_REG = { firstName: '', lastName: '', email: '', phone: '', password:
 export function RegisterPage() {
   const t = useT();
   const navigate = useNavigate();
+  const toast = useToast();
   const [form, setForm] = useState(EMPTY_REG);
   const [loading, setLoading] = useState(false);
   const errors = useFormErrors();
@@ -168,8 +169,14 @@ export function RegisterPage() {
     if (!errors.setLocal(validateRegistrationForm(clean))) return;
     setLoading(true);
     try {
-      await registerAccount(clean);
-      navigate('/verify');
+      const { user } = await registerAccount(clean);
+      if (user) {
+        // No email confirmation on this server: straight into the app.
+        toast.show(t('auth.welcome', { name: user.firstName }), { icon: 'check', tone: 'accent' });
+        navigate('/', { replace: true });
+      } else {
+        navigate('/verify');
+      }
     } catch (err) {
       errors.fromServer(err);
       setLoading(false);

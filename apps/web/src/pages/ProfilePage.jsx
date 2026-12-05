@@ -5,7 +5,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
-  useAuth, signOut, updateProfile, changePassword, deleteAccount, useFavorites, useNotes, initials, formatE164,
+  useAuth, getConfig, signOut, updateProfile, changePassword, deleteAccount, useFavorites, useNotes, initials, formatE164,
   getLocale, useT, errorText,
 } from '@jaryq/shared';
 import { PanelPage } from '../components/layout/Panel.jsx';
@@ -15,6 +15,7 @@ import { Icon } from '../components/ui/Icon.jsx';
 import { TrustedContactsManager } from '../components/contacts/TrustedContacts.jsx';
 import { FavoritesList } from '../components/place/FavoritesList.jsx';
 import { useToast } from '../hooks/useToast.jsx';
+import { GuestNotice } from '../components/layout/TopBar.jsx';
 
 /** Server errors with a field go next to it; anything else above the buttons. */
 function useErrors() {
@@ -227,6 +228,7 @@ export function ProfilePage() {
 
   return (
     <PanelPage title={t('profile.title')}>
+      {getConfig().guest && <GuestNotice />}
       <section className="profile-section" aria-labelledby="account-title">
         <SectionTitle><span id="account-title">{t('profile.accountInfo')}</span></SectionTitle>
         {panel === 'edit' ? <EditProfileForm user={user} onDone={() => setPanel(null)} /> : (

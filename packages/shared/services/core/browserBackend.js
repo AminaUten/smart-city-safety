@@ -4,7 +4,8 @@
  * It answers the same endpoints as apps/api, with the same rules, response shapes and error codes, so every
  * screen works unchanged. Differences, all shown to the user:
  *   - accounts, sessions, trusted contacts and SOS history are stored in this browser only;
- *   - no email is sent: the verification / reset code is returned to the app and shown on screen as a demo code;
+ *   - no email is sent: a new account is ready at once (no confirmation step), and the password-reset code is
+ *     returned to the app and shown on screen as a demo code;
  *   - no SMS is sent: an SOS is recorded with notificationStatus "not_configured" and the app offers the
  *     clearly labelled "send from my own phone" fallback. Nothing ever claims an alert was delivered.
  *
@@ -248,9 +249,10 @@ route('POST', '/auth/register', async ({ s, body }) => {
   if (byEmail) deleteUser(s, byEmail.id);
   if (byPhone && byPhone.id !== byEmail?.id) deleteUser(s, byPhone.id);
   const t = now();
-  const user = { id: newId(), firstName, lastName, email, phone, passwordHash: await hashPassword(password), verifiedAt: null, createdAt: t, updatedAt: t };
+  // No email can be sent from the browser, so a code would prove nothing: the account is ready at once.
+  const user = { id: newId(), firstName, lastName, email, phone, passwordHash: await hashPassword(password), verifiedAt: t, createdAt: t, updatedAt: t };
   s.users.push(user);
-  return { status: 201, data: { verification: await issueCode(s, user, 'verify_email') } };
+  return { status: 201, data: await createSession(s, user) };
 });
 
 route('POST', '/auth/verify-email', async ({ s, body }) => {
@@ -283,16 +285,8 @@ route('POST', '/auth/login', async ({ s, body }) => {
     throw httpError(401, 'Incorrect email or password.', { code: 'invalid-credentials' });
   }
   delete s.hits[`login-email:${email}`];
-  if (!user.verifiedAt) {
-    let verification;
-    try {
-      verification = await issueCode(s, user, 'verify_email');
-    } catch (e) {
-      if (e.code !== 'resend-cooldown') throw e;
-      verification = { email: user.email, resendAfter: e.retryAfter, emailSent: false, cooldown: true };
-    }
-    throw httpError(403, 'Confirm your email to continue. We sent you a new code.', { code: 'email-unverified', details: { verification } });
-  }
+  // Accounts made by older demo versions were left unconfirmed; the correct password is enough here.
+  if (!user.verifiedAt) user.verifiedAt = user.updatedAt = now();
   return createSession(s, user);
 });
 

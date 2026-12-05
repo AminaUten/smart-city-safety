@@ -124,8 +124,15 @@ function PhoneFallback({ message, phones }) {
   const toast = useToast();
   return (
     <div className="sos-fallback">
-      <p className="sos-fallback__label"><Icon name="info" size={14} /> {t('sos.fallbackLabel')}</p>
-      <a className="btn btn--accent btn--lg btn--block" href={smsLink(phones, message)}><Icon name="message" size={18} /><span>{t('sos.sendFromPhone')}</span></a>
+      {getConfig().guest ? (
+        // Guest demo: the sample contacts are fictional, so no message app is opened.
+        <p className="sos-fallback__label"><Icon name="info" size={14} /> {t('guest.sosNote')}</p>
+      ) : (
+        <>
+          <p className="sos-fallback__label"><Icon name="info" size={14} /> {t('sos.fallbackLabel')}</p>
+          <a className="btn btn--accent btn--lg btn--block" href={smsLink(phones, message)}><Icon name="message" size={18} /><span>{t('sos.sendFromPhone')}</span></a>
+        </>
+      )}
       <details className="sos-message">
         <summary>{t('sos.message')}</summary>
         <pre>{message}</pre>

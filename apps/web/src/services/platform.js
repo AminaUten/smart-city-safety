@@ -4,9 +4,10 @@
  */
 import { createWebStorageAdapter, setDeviceLocation, setLocating } from '@jaryq/shared';
 
-export function createStorage() {
+/** `kind` "session" keeps data only until the tab is closed (guest demo); "local" keeps it on this device. */
+export function createStorage(kind = 'local') {
   try {
-    return createWebStorageAdapter(window.localStorage);
+    return createWebStorageAdapter(kind === 'session' ? window.sessionStorage : window.localStorage);
   } catch {
     return createWebStorageAdapter({ getItem() { throw new Error(); }, setItem() { throw new Error(); }, removeItem() {} });
   }

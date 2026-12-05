@@ -229,6 +229,13 @@ export function createApp({ config, db, mailer, sms, log = console }) {
       q.insertUser.run(id, firstName, lastName, email, phone, hash, now, now);
     });
 
+    if (!config.requireEmailVerification) {
+      // Demo server: no confirmation step — the account is ready and signed in at once.
+      q.verifyUser.run(now, now, id);
+      log.info(`[auth] registered ${id} (email verification off)`);
+      return { status: 201, data: createSession(q.userById.get(id), req) };
+    }
+
     try {
       const verification = await issueCode(q.userById.get(id), 'verify_email', body.language);
       log.info(`[auth] registered ${id}`);
@@ -279,7 +286,10 @@ export function createApp({ config, db, mailer, sms, log = console }) {
       throw new HttpError(401, 'Incorrect email or password.', { code: 'invalid-credentials' });
     }
     limiter.reset(`login-email:${email}`);
-    if (!user.email_verified_at) {
+    if (!user.email_verified_at && !config.requireEmailVerification) {
+      const now = nowIso();
+      q.verifyUser.run(now, now, user.id); // verification switched off after this account signed up
+    } else if (!user.email_verified_at) {
       let verification;
       try {
         verification = await issueCode(user, 'verify_email', body.language);
@@ -302,6 +312,10 @@ export function createApp({ config, db, mailer, sms, log = console }) {
     limit(`forgot-ip:${ip}`, 10, 60 * MIN);
     const email = validateEmail(body.email);
     limit(`forgot-email:${email}`, 5, 60 * MIN);
+    if (config.isProduction && mailer.provider !== 'resend') {
+      // Without an email provider a production server cannot deliver the code — say so instead of pretending.
+      throw new HttpError(503, 'Password recovery by email is not available on this server.', { code: 'email-unavailable' });
+    }
     const user = q.userByEmail.get(email);
     // Same answer whether or not the account exists.
     const generic = { email, resendAfter: config.resendCooldownSeconds, emailSent: mailer.provider === 'resend' };

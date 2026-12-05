@@ -5,7 +5,7 @@
 import { after, before, describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHmac } from 'node:crypto';
-import { createServerConfig } from '../src/config.js';
+import { assertProductionReady, createServerConfig } from '../src/config.js';
 import { startServer } from '../src/server.js';
 
 function makeFakeSms() {
@@ -315,5 +315,50 @@ describe('SOS with an SMS provider', () => {
     const updated = await ctx.api('GET', `/sos/${event.id}`, { token });
     const statuses = updated.data.event.notifications.map((n) => n.status).sort();
     assert.deepEqual(statuses, ['accepted', 'delivered']);
+  });
+});
+
+describe('demo server: email verification switched off', () => {
+  let ctx;
+  before(async () => { ctx = await boot({ env: { REQUIRE_EMAIL_VERIFICATION: 'false' } }); });
+  after(() => ctx.close());
+
+  it('signs a new account in at once, still hashing the password', async () => {
+    const r = await ctx.api('POST', '/auth/register', { body: person({ email: 'demo@example.kz', phone: '+77015550001' }) });
+    assert.equal(r.status, 201);
+    assert.ok(r.data.token);
+    assert.equal(r.data.verification, undefined);
+    assert.equal(r.data.user.emailVerified, true);
+    const me = await ctx.api('GET', '/me', { token: r.data.token });
+    assert.equal(me.status, 200);
+    const row = ctx.db.prepare('SELECT password_hash FROM users WHERE email = ?').get('demo@example.kz');
+    assert.ok(!row.password_hash.includes('Lumiere2026'));
+  });
+
+  it('logs in and out with email and password; protected routes still need a session', async () => {
+    const login = await ctx.api('POST', '/auth/login', { body: { email: 'demo@example.kz', password: 'Lumiere2026' } });
+    assert.equal(login.status, 200);
+    assert.equal((await ctx.api('POST', '/auth/logout', { token: login.data.token })).status, 204);
+    assert.equal((await ctx.api('GET', '/me', { token: login.data.token })).status, 401);
+    assert.equal((await ctx.api('GET', '/contacts')).status, 401);
+    const wrong = await ctx.api('POST', '/auth/login', { body: { email: 'demo@example.kz', password: 'wrongPass1' } });
+    assert.equal(wrong.status, 401);
+    assert.equal(wrong.data.code, 'invalid-credentials');
+  });
+
+  it('may start in production without an email provider, but then refuses password recovery by email', async () => {
+    const config = createServerConfig({ NODE_ENV: 'production', REQUIRE_EMAIL_VERIFICATION: 'false', DATABASE_FILE: ':memory:', PORT: '0', HOST: '127.0.0.1' });
+    assert.doesNotThrow(() => assertProductionReady(config));
+    assert.throws(() => assertProductionReady(createServerConfig({ NODE_ENV: 'production' })), /RESEND_API_KEY/);
+    const srv = await startServer({ ...config, serveWeb: false }, { quiet: true });
+    try {
+      const res = await fetch(`http://127.0.0.1:${srv.port}/api/auth/password/forgot`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: 'x@example.kz' }),
+      });
+      assert.equal(res.status, 503);
+      assert.equal((await res.json()).code, 'email-unavailable');
+    } finally {
+      await srv.close();
+    }
   });
 });
