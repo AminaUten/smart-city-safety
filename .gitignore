@@ -21,3 +21,4 @@ apps/api/data/
 *.db
 *.db-wal
 *.db-shm
+.vercel
