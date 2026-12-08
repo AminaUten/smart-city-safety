@@ -81,12 +81,17 @@ export async function demoReply(message, history, context = {}) {
   const originKey = context.location?.isDemo || !context.location ? 'demo' : 'real';
   const i18n = {};
   for (const l of LANGS) {
-    const first = places[0] ? { name: places[0].name, distance: formatDistanceIn(places[0].distanceMeters ?? distanceMeters(origin, places[0]), l) } : {};
-    const list = places.slice(1).map((p) => `• ${p.name} — ${formatDistanceIn(p.distanceMeters, l)}`).join('\n') || '•';
+    const dist = (p) => formatDistanceIn(p.distanceMeters ?? distanceMeters(origin, p), l);
+    const first = places[0] ? { name: places[0].name, distance: dist(places[0]) } : {};
+    const bullet = (p) => `• ${p.name} — ${dist(p)}`;
+    // {{list}}: the places after the nearest one; {{all}}: every place found, nearest first.
+    const list = places.slice(1).map(bullet).join('\n') || '•';
+    const all = places.map(bullet).join('\n');
     i18n[l] = render(intent.text[l] || intent.text.en, {
       origin: responses.origin[originKey][l],
       first,
       list,
+      all,
       radius: getConfig().routing.safetyRadiusMeters,
     }).trim();
   }

@@ -1,0 +1,19 @@
+# Files never uploaded by `vercel deploy` from this folder (Vercel installs and builds on its own servers).
+node_modules
+**/node_modules
+**/dist
+.expo
+.vercel
+.netlify
+backups
+# Local API database: real accounts and SOS history must never leave this machine.
+apps/api/data
+*.db
+*.db-wal
+*.db-shm
+# Secrets (the demo build needs none; .env.demo and the .env.example files are safe and stay)
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store

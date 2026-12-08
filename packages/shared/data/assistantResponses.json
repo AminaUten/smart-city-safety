@@ -1,5 +1,5 @@
 {
-  "_comment": "Prepared answers for the local demo assistant, in en/ru/kk. Keywords are matched against a transliterated, lowercase message (Kazakh/Russian are transliterated to Latin first, e.g. 'полиция' → 'politsiia'). Higher priority wins. quickReplies are ids from constants/assistant.js. Placeholders: {{origin}}, {{first.name}}, {{first.distance}}, {{list}}, {{radius}}.",
+  "_comment": "Prepared answers for the local demo assistant, in en/ru/kk. Keywords are matched against a transliterated, lowercase message (Kazakh/Russian are transliterated to Latin first, e.g. 'полиция' → 'politsiia'). Higher priority wins. quickReplies are ids from constants/assistant.js. Placeholders: {{origin}}, {{first.name}}, {{first.distance}}, {{list}} (places after the nearest), {{all}} (every place found), {{radius}}.",
   "intents": [
     {
       "id": "followed",
@@ -45,9 +45,9 @@
       "keywords": ["pharmac", "drug", "medicine", "apteka", "lekarstv", "dari", "darihana"],
       "lookup": { "categories": ["pharmacy"], "limit": 3 },
       "text": {
-        "en": "These pharmacies are listed as **open 24/7** in OpenStreetMap. The closest to {{origin}} is **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nOpening hours are community data — call ahead if you can.",
-        "ru": "Эти аптеки отмечены в OpenStreetMap как **круглосуточные**. Ближайшая — **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nЧасы работы — данные сообщества, по возможности уточните по телефону.",
-        "kk": "Бұл дәріханалар OpenStreetMap-та **тәулік бойы ашық** деп белгіленген. Ең жақыны — **{{first.name}}** ({{first.distance}}).\n\n{{list}}\n\nЖұмыс уақыты — қауымдастық деректері, мүмкін болса алдын ала қоңырау шалыңыз."
+        "en": "Pharmacies near {{origin}} listed as **open 24/7** in OpenStreetMap. The closest is **{{first.name}}** ({{first.distance}}).\n\n{{all}}\n\nOpening hours are community data — call ahead if you can.",
+        "ru": "Аптеки рядом, отмеченные в OpenStreetMap как **круглосуточные**. Ближайшая — **{{first.name}}** ({{first.distance}}).\n\n{{all}}\n\nЧасы работы — данные сообщества, по возможности уточните по телефону.",
+        "kk": "Жақын маңдағы OpenStreetMap-та **тәулік бойы ашық** деп белгіленген дәріханалар. Ең жақыны — **{{first.name}}** ({{first.distance}}).\n\n{{all}}\n\nЖұмыс уақыты — қауымдастық деректері, мүмкін болса алдын ала қоңырау шалыңыз."
       },
       "actions": ["route-first", "select-first"],
       "quickReplies": ["emergency", "transport"]
@@ -84,9 +84,9 @@
       "keywords": ["open", "24", "all night", "food", "shop", "store", "eat", "kruglosut", "magazin", "ashik", "tungi", "tauligine"],
       "lookup": { "categories": ["open24"], "limit": 4 },
       "text": {
-        "en": "Staffed places near {{origin}} that are **open all night** — good spots to wait, warm up or ask for help:\n\n{{list}}",
-        "ru": "Места с персоналом поблизости, которые **открыты всю ночь** — здесь можно подождать, согреться или попросить помощи:\n\n{{list}}",
-        "kk": "Жақын маңдағы **түні бойы ашық**, қызметкерлері бар орындар — күтуге, жылынуға немесе көмек сұрауға болады:\n\n{{list}}"
+        "en": "Staffed places near {{origin}} that are **open all night** — good spots to wait, warm up or ask for help:\n\n{{all}}",
+        "ru": "Места с персоналом поблизости, которые **открыты всю ночь** — здесь можно подождать, согреться или попросить помощи:\n\n{{all}}",
+        "kk": "Жақын маңдағы **түні бойы ашық**, қызметкерлері бар орындар — күтуге, жылынуға немесе көмек сұрауға болады:\n\n{{all}}"
       },
       "actions": ["route-first", "select-first", "filter:safeSpots"],
       "quickReplies": ["police", "safe-route"]
